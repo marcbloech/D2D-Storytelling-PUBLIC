@@ -1,0 +1,1238 @@
+[
+    {
+        "skill": "Leadership and Management",
+        "course_count": 184.0,
+        "avg_rating": 4.6891304348,
+        "avg_enrollment": 92686.5027322404
+    },
+    {
+        "skill": "Data Analysis",
+        "course_count": 170.0,
+        "avg_rating": 4.6479289941,
+        "avg_enrollment": 186996.7083333333
+    },
+    {
+        "skill": "Communication",
+        "course_count": 134.0,
+        "avg_rating": 4.7044776119,
+        "avg_enrollment": 142113.3
+    },
+    {
+        "skill": "Critical Thinking",
+        "course_count": 119.0,
+        "avg_rating": 4.6840336134,
+        "avg_enrollment": 168011.7179487179
+    },
+    {
+        "skill": "Computer Programming",
+        "course_count": 107.0,
+        "avg_rating": 4.5990654206,
+        "avg_enrollment": 188561.3173076923
+    },
+    {
+        "skill": "Strategy",
+        "course_count": 105.0,
+        "avg_rating": 4.6923809524,
+        "avg_enrollment": 106657.6666666667
+    },
+    {
+        "skill": "Strategy and Operations",
+        "course_count": 99.0,
+        "avg_rating": 4.7050505051,
+        "avg_enrollment": 136546.0404040404
+    },
+    {
+        "skill": "Business Analysis",
+        "course_count": 94.0,
+        "avg_rating": 4.6904255319,
+        "avg_enrollment": 183216.376344086
+    },
+    {
+        "skill": "Problem Solving",
+        "course_count": 91.0,
+        "avg_rating": 4.6681318681,
+        "avg_enrollment": 180185.4831460674
+    },
+    {
+        "skill": "Machine Learning",
+        "course_count": 88.0,
+        "avg_rating": 4.5988636364,
+        "avg_enrollment": 154870.4597701149
+    },
+    {
+        "skill": "Python Programming",
+        "course_count": 78.0,
+        "avg_rating": 4.5987179487,
+        "avg_enrollment": 278887.3717948718
+    },
+    {
+        "skill": "Finance",
+        "course_count": 75.0,
+        "avg_rating": 4.644,
+        "avg_enrollment": 138086.1866666667
+    },
+    {
+        "skill": "Decision Making",
+        "course_count": 74.0,
+        "avg_rating": 4.6797297297,
+        "avg_enrollment": 119218.7432432432
+    },
+    {
+        "skill": "Algorithms",
+        "course_count": 73.0,
+        "avg_rating": 4.6136986301,
+        "avg_enrollment": 202388.7746478873
+    },
+    {
+        "skill": "Data Management",
+        "course_count": 70.0,
+        "avg_rating": 4.6328571429,
+        "avg_enrollment": 189425.2173913044
+    },
+    {
+        "skill": "Cloud Computing",
+        "course_count": 69.0,
+        "avg_rating": 4.6231884058,
+        "avg_enrollment": 117918.4117647059
+    },
+    {
+        "skill": "Marketing",
+        "course_count": 67.0,
+        "avg_rating": 4.7044776119,
+        "avg_enrollment": 162106.6865671642
+    },
+    {
+        "skill": "Data Visualization",
+        "course_count": 65.0,
+        "avg_rating": 4.64,
+        "avg_enrollment": 206164.0625
+    },
+    {
+        "skill": "Probability & Statistics",
+        "course_count": 62.0,
+        "avg_rating": 4.6193548387,
+        "avg_enrollment": 114438.1451612903
+    },
+    {
+        "skill": "Planning",
+        "course_count": 62.0,
+        "avg_rating": 4.7209677419,
+        "avg_enrollment": 120417.6129032258
+    },
+    {
+        "skill": "Risk Management",
+        "course_count": 62.0,
+        "avg_rating": 4.685483871,
+        "avg_enrollment": 101693.0338983051
+    },
+    {
+        "skill": "Project Management",
+        "course_count": 58.0,
+        "avg_rating": 4.7120689655,
+        "avg_enrollment": 188789.9074074074
+    },
+    {
+        "skill": "Generative AI",
+        "course_count": 55.0,
+        "avg_rating": 4.6581818182,
+        "avg_enrollment": 13803.6382978723
+    },
+    {
+        "skill": "Software Engineering",
+        "course_count": 52.0,
+        "avg_rating": 4.6653846154,
+        "avg_enrollment": 161962.3265306122
+    },
+    {
+        "skill": "Programming Principles",
+        "course_count": 52.0,
+        "avg_rating": 4.6461538462,
+        "avg_enrollment": 243591.9
+    },
+    {
+        "skill": "Human Learning",
+        "course_count": 51.0,
+        "avg_rating": 4.6607843137,
+        "avg_enrollment": 117597.3725490196
+    },
+    {
+        "skill": "Machine Learning Algorithms",
+        "course_count": 49.0,
+        "avg_rating": 4.6102040816,
+        "avg_enrollment": 155120.3469387755
+    },
+    {
+        "skill": "General Statistics",
+        "course_count": 46.0,
+        "avg_rating": 4.602173913,
+        "avg_enrollment": 182221.1521739131
+    },
+    {
+        "skill": "Accounting",
+        "course_count": 46.0,
+        "avg_rating": 4.6456521739,
+        "avg_enrollment": 93951.5
+    },
+    {
+        "skill": "Collaboration",
+        "course_count": 44.0,
+        "avg_rating": 4.6659090909,
+        "avg_enrollment": 116077.511627907
+    },
+    {
+        "skill": "Mathematics",
+        "course_count": 43.0,
+        "avg_rating": 4.6348837209,
+        "avg_enrollment": 168484.6097560975
+    },
+    {
+        "skill": "Data Structures",
+        "course_count": 41.0,
+        "avg_rating": 4.5926829268,
+        "avg_enrollment": 186509.2051282051
+    },
+    {
+        "skill": "Databases",
+        "course_count": 40.0,
+        "avg_rating": 4.6575,
+        "avg_enrollment": 148383.9230769231
+    },
+    {
+        "skill": "Deep Learning",
+        "course_count": 40.0,
+        "avg_rating": 4.6525,
+        "avg_enrollment": 225366.025
+    },
+    {
+        "skill": "Applied Machine Learning",
+        "course_count": 38.0,
+        "avg_rating": 4.6421052632,
+        "avg_enrollment": 193635.2368421053
+    },
+    {
+        "skill": "Organizational Development",
+        "course_count": 38.0,
+        "avg_rating": 4.6973684211,
+        "avg_enrollment": 131293.2631578947
+    },
+    {
+        "skill": "SQL",
+        "course_count": 37.0,
+        "avg_rating": 4.6513513514,
+        "avg_enrollment": 294188.3333333333
+    },
+    {
+        "skill": "Prompt Engineering",
+        "course_count": 36.0,
+        "avg_rating": 4.7257142857,
+        "avg_enrollment": 10686.2068965517
+    },
+    {
+        "skill": "Writing",
+        "course_count": 35.0,
+        "avg_rating": 4.76,
+        "avg_enrollment": 206135.794117647
+    },
+    {
+        "skill": "Artificial Neural Networks",
+        "course_count": 35.0,
+        "avg_rating": 4.62,
+        "avg_enrollment": 196062.4571428571
+    },
+    {
+        "skill": "Spreadsheet Software",
+        "course_count": 34.0,
+        "avg_rating": 4.6823529412,
+        "avg_enrollment": 425751.0909090909
+    },
+    {
+        "skill": "ChatGPT",
+        "course_count": 34.0,
+        "avg_rating": 4.7352941176,
+        "avg_enrollment": 10648.1785714286
+    },
+    {
+        "skill": "Web Development",
+        "course_count": 33.0,
+        "avg_rating": 4.5787878788,
+        "avg_enrollment": 144102.53125
+    },
+    {
+        "skill": "Big Data",
+        "course_count": 33.0,
+        "avg_rating": 4.6,
+        "avg_enrollment": 67026.625
+    },
+    {
+        "skill": "Computer Programming Tools",
+        "course_count": 33.0,
+        "avg_rating": 4.6242424242,
+        "avg_enrollment": 225409.4516129032
+    },
+    {
+        "skill": "Mathematical Theory & Analysis",
+        "course_count": 31.0,
+        "avg_rating": 4.6774193548,
+        "avg_enrollment": 162834.3548387097
+    },
+    {
+        "skill": "Entrepreneurship",
+        "course_count": 31.0,
+        "avg_rating": 4.7419354839,
+        "avg_enrollment": 166414.4516129032
+    },
+    {
+        "skill": "User Experience",
+        "course_count": 30.0,
+        "avg_rating": 4.6466666667,
+        "avg_enrollment": 164279.1666666667
+    },
+    {
+        "skill": "Prompt Patterns",
+        "course_count": 30.0,
+        "avg_rating": 4.7533333333,
+        "avg_enrollment": 11406.8333333333
+    },
+    {
+        "skill": "Investment Management",
+        "course_count": 30.0,
+        "avg_rating": 4.5766666667,
+        "avg_enrollment": 68547.5666666667
+    },
+    {
+        "skill": "Network Security",
+        "course_count": 28.0,
+        "avg_rating": 4.7071428571,
+        "avg_enrollment": 169506.1785714286
+    },
+    {
+        "skill": "Research and Design",
+        "course_count": 28.0,
+        "avg_rating": 4.6857142857,
+        "avg_enrollment": 96316.0714285714
+    },
+    {
+        "skill": "Regression",
+        "course_count": 27.0,
+        "avg_rating": 4.6185185185,
+        "avg_enrollment": 138875.4074074074
+    },
+    {
+        "skill": "Statistical Programming",
+        "course_count": 27.0,
+        "avg_rating": 4.637037037,
+        "avg_enrollment": 115900.1851851852
+    },
+    {
+        "skill": "Operations Management",
+        "course_count": 26.0,
+        "avg_rating": 4.6769230769,
+        "avg_enrollment": 87977.2692307692
+    },
+    {
+        "skill": "Market Research",
+        "course_count": 26.0,
+        "avg_rating": 4.6730769231,
+        "avg_enrollment": 85716.2692307692
+    },
+    {
+        "skill": "Data Analysis Software",
+        "course_count": 26.0,
+        "avg_rating": 4.6115384615,
+        "avg_enrollment": 105664.5384615385
+    },
+    {
+        "skill": "Business Communication",
+        "course_count": 26.0,
+        "avg_rating": 4.7230769231,
+        "avg_enrollment": 473596.36
+    },
+    {
+        "skill": "Design and Product",
+        "course_count": 25.0,
+        "avg_rating": 4.676,
+        "avg_enrollment": 127684.52
+    },
+    {
+        "skill": "Change Management",
+        "course_count": 25.0,
+        "avg_rating": 4.684,
+        "avg_enrollment": 236383.0434782609
+    },
+    {
+        "skill": "Artificial Intelligence",
+        "course_count": 25.0,
+        "avg_rating": 4.688,
+        "avg_enrollment": 109580.75
+    },
+    {
+        "skill": "Google Cloud Platform",
+        "course_count": 25.0,
+        "avg_rating": 4.604,
+        "avg_enrollment": 54694.4166666667
+    },
+    {
+        "skill": "Innovation",
+        "course_count": 25.0,
+        "avg_rating": 4.696,
+        "avg_enrollment": 128328.48
+    },
+    {
+        "skill": "Software Architecture",
+        "course_count": 24.0,
+        "avg_rating": 4.6583333333,
+        "avg_enrollment": 50290.0
+    },
+    {
+        "skill": "Creativity",
+        "course_count": 24.0,
+        "avg_rating": 4.7333333333,
+        "avg_enrollment": 126558.2083333333
+    },
+    {
+        "skill": "People Analysis",
+        "course_count": 24.0,
+        "avg_rating": 4.6708333333,
+        "avg_enrollment": 99073.1666666667
+    },
+    {
+        "skill": "Social Media",
+        "course_count": 24.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 183759.9583333333
+    },
+    {
+        "skill": "Business Psychology",
+        "course_count": 23.0,
+        "avg_rating": 4.7086956522,
+        "avg_enrollment": 102492.9565217391
+    },
+    {
+        "skill": "DevOps",
+        "course_count": 23.0,
+        "avg_rating": 4.5909090909,
+        "avg_enrollment": 38535.619047619
+    },
+    {
+        "skill": "Brand Management",
+        "course_count": 23.0,
+        "avg_rating": 4.7391304348,
+        "avg_enrollment": 172470.6956521739
+    },
+    {
+        "skill": "Sales",
+        "course_count": 23.0,
+        "avg_rating": 4.7086956522,
+        "avg_enrollment": 116607.7826086956
+    },
+    {
+        "skill": "Large Language Models",
+        "course_count": 22.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 11835.7222222222
+    },
+    {
+        "skill": "Theoretical Computer Science",
+        "course_count": 21.0,
+        "avg_rating": 4.6428571429,
+        "avg_enrollment": 121629.0
+    },
+    {
+        "skill": "Artificial Intelligence (AI)",
+        "course_count": 20.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 8438.1176470588
+    },
+    {
+        "skill": "Software Testing",
+        "course_count": 20.0,
+        "avg_rating": 4.575,
+        "avg_enrollment": 82920.9
+    },
+    {
+        "skill": "Data Visualization Software",
+        "course_count": 19.0,
+        "avg_rating": 4.6263157895,
+        "avg_enrollment": 115348.7368421053
+    },
+    {
+        "skill": "Operating Systems",
+        "course_count": 18.0,
+        "avg_rating": 4.6555555556,
+        "avg_enrollment": 38734.0
+    },
+    {
+        "skill": "General Accounting",
+        "course_count": 18.0,
+        "avg_rating": 4.6388888889,
+        "avg_enrollment": 129161.6111111111
+    },
+    {
+        "skill": "Network Architecture",
+        "course_count": 18.0,
+        "avg_rating": 4.7055555556,
+        "avg_enrollment": 273608.7222222222
+    },
+    {
+        "skill": "Probability Distribution",
+        "course_count": 18.0,
+        "avg_rating": 4.6444444444,
+        "avg_enrollment": 98494.0555555556
+    },
+    {
+        "skill": "Advertising",
+        "course_count": 17.0,
+        "avg_rating": 4.7470588235,
+        "avg_enrollment": 227579.5882352941
+    },
+    {
+        "skill": "Human Resources",
+        "course_count": 17.0,
+        "avg_rating": 4.7117647059,
+        "avg_enrollment": 136194.0588235294
+    },
+    {
+        "skill": "Chain of Thought Prompting",
+        "course_count": 16.0,
+        "avg_rating": 4.8,
+        "avg_enrollment": 12589.3846153846
+    },
+    {
+        "skill": "Data Manipulation",
+        "course_count": 16.0,
+        "avg_rating": 4.5125,
+        "avg_enrollment": 183316.3125
+    },
+    {
+        "skill": "Computer Architecture",
+        "course_count": 16.0,
+        "avg_rating": 4.66875,
+        "avg_enrollment": 230913.6
+    },
+    {
+        "skill": "Supply Chain and Logistics",
+        "course_count": 16.0,
+        "avg_rating": 4.70625,
+        "avg_enrollment": 206693.9375
+    },
+    {
+        "skill": "Stakeholder Management",
+        "course_count": 15.0,
+        "avg_rating": 4.6866666667,
+        "avg_enrollment": 146295.2727272727
+    },
+    {
+        "skill": "Large Language Models (LLM)",
+        "course_count": 14.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 10009.2727272727
+    },
+    {
+        "skill": "Natural Language Generation",
+        "course_count": 14.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 10009.2727272727
+    },
+    {
+        "skill": "Conflict Management",
+        "course_count": 14.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 82910.4166666667
+    },
+    {
+        "skill": "Graph Theory",
+        "course_count": 14.0,
+        "avg_rating": 4.6,
+        "avg_enrollment": 202465.8461538462
+    },
+    {
+        "skill": "Human Computer Interaction",
+        "course_count": 14.0,
+        "avg_rating": 4.65,
+        "avg_enrollment": 273895.5
+    },
+    {
+        "skill": "Adaptability",
+        "course_count": 14.0,
+        "avg_rating": 4.7071428571,
+        "avg_enrollment": 371517.5384615384
+    },
+    {
+        "skill": "Negotiation",
+        "course_count": 14.0,
+        "avg_rating": 4.6928571429,
+        "avg_enrollment": 219443.4285714286
+    },
+    {
+        "skill": "Linear Algebra",
+        "course_count": 13.0,
+        "avg_rating": 4.6923076923,
+        "avg_enrollment": 144268.1538461538
+    },
+    {
+        "skill": "Automation",
+        "course_count": 13.0,
+        "avg_rating": 4.5769230769,
+        "avg_enrollment": 82962.0
+    },
+    {
+        "skill": "Security Engineering",
+        "course_count": 13.0,
+        "avg_rating": 4.6846153846,
+        "avg_enrollment": 80715.2307692308
+    },
+    {
+        "skill": "People Development",
+        "course_count": 13.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 96116.5384615385
+    },
+    {
+        "skill": "Emotional Intelligence",
+        "course_count": 13.0,
+        "avg_rating": 4.6923076923,
+        "avg_enrollment": 89062.4545454545
+    },
+    {
+        "skill": "Computer Networking",
+        "course_count": 13.0,
+        "avg_rating": 4.7076923077,
+        "avg_enrollment": 441370.6153846154
+    },
+    {
+        "skill": "Computer Vision",
+        "course_count": 13.0,
+        "avg_rating": 4.6615384615,
+        "avg_enrollment": 174226.1538461538
+    },
+    {
+        "skill": "Data Transformation",
+        "course_count": 12.0,
+        "avg_rating": 4.5333333333,
+        "avg_enrollment": 104327.25
+    },
+    {
+        "skill": "Leadership Development",
+        "course_count": 12.0,
+        "avg_rating": 4.75,
+        "avg_enrollment": 69843.4166666667
+    },
+    {
+        "skill": "Debugging",
+        "course_count": 11.0,
+        "avg_rating": 4.5818181818,
+        "avg_enrollment": 78498.0909090909
+    },
+    {
+        "skill": "Cyberattacks",
+        "course_count": 11.0,
+        "avg_rating": 4.6818181818,
+        "avg_enrollment": 48502.6363636364
+    },
+    {
+        "skill": "Culture",
+        "course_count": 11.0,
+        "avg_rating": 4.7090909091,
+        "avg_enrollment": 151734.1818181818
+    },
+    {
+        "skill": "Microsoft Excel",
+        "course_count": 11.0,
+        "avg_rating": 4.6363636364,
+        "avg_enrollment": 176101.7272727273
+    },
+    {
+        "skill": "Data Import\/Export",
+        "course_count": 11.0,
+        "avg_rating": 4.5909090909,
+        "avg_enrollment": 174825.9090909091
+    },
+    {
+        "skill": "Computer Graphics",
+        "course_count": 11.0,
+        "avg_rating": 4.7272727273,
+        "avg_enrollment": 184869.6363636364
+    },
+    {
+        "skill": "Cloud Storage",
+        "course_count": 11.0,
+        "avg_rating": 4.6454545455,
+        "avg_enrollment": 72539.9090909091
+    },
+    {
+        "skill": "Interactive Design",
+        "course_count": 11.0,
+        "avg_rating": 4.6727272727,
+        "avg_enrollment": 236838.8181818182
+    },
+    {
+        "skill": "Natural Language Processing",
+        "course_count": 10.0,
+        "avg_rating": 4.49,
+        "avg_enrollment": 37757.7
+    },
+    {
+        "skill": "Performance Tuning",
+        "course_count": 10.0,
+        "avg_rating": 4.67,
+        "avg_enrollment": 216825.6
+    },
+    {
+        "skill": "Network Model",
+        "course_count": 10.0,
+        "avg_rating": 4.74,
+        "avg_enrollment": 437545.7
+    },
+    {
+        "skill": "Experiment",
+        "course_count": 10.0,
+        "avg_rating": 4.67,
+        "avg_enrollment": 54402.3
+    },
+    {
+        "skill": "Data Modeling",
+        "course_count": 10.0,
+        "avg_rating": 4.65,
+        "avg_enrollment": 53855.9
+    },
+    {
+        "skill": "Storytelling",
+        "course_count": 9.0,
+        "avg_rating": 4.5666666667,
+        "avg_enrollment": 61574.7777777778
+    },
+    {
+        "skill": "Graphic Design",
+        "course_count": 9.0,
+        "avg_rating": 4.6555555556,
+        "avg_enrollment": 181799.2222222222
+    },
+    {
+        "skill": "Cybersecurity",
+        "course_count": 9.0,
+        "avg_rating": 4.7111111111,
+        "avg_enrollment": 78445.6666666667
+    },
+    {
+        "skill": "Stakeholder Engagement",
+        "course_count": 9.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 22682.2857142857
+    },
+    {
+        "skill": "HTML and CSS",
+        "course_count": 9.0,
+        "avg_rating": 4.6888888889,
+        "avg_enrollment": 274582.2222222222
+    },
+    {
+        "skill": "Data Storytelling",
+        "course_count": 9.0,
+        "avg_rating": 4.7111111111,
+        "avg_enrollment": 95579.0
+    },
+    {
+        "skill": "Calculus",
+        "course_count": 9.0,
+        "avg_rating": 4.6888888889,
+        "avg_enrollment": 105197.1111111111
+    },
+    {
+        "skill": "Data Science",
+        "course_count": 9.0,
+        "avg_rating": 4.6888888889,
+        "avg_enrollment": 108957.6666666667
+    },
+    {
+        "skill": "Application Deployment",
+        "course_count": 9.0,
+        "avg_rating": 4.4777777778,
+        "avg_enrollment": 22879.4444444444
+    },
+    {
+        "skill": "Agile Methodology",
+        "course_count": 9.0,
+        "avg_rating": 4.6222222222,
+        "avg_enrollment": 82796.8333333333
+    },
+    {
+        "skill": "Influencing",
+        "course_count": 8.0,
+        "avg_rating": 4.75,
+        "avg_enrollment": 81353.0
+    },
+    {
+        "skill": "Digital Transformation",
+        "course_count": 8.0,
+        "avg_rating": 4.6375,
+        "avg_enrollment": 56884.875
+    },
+    {
+        "skill": "Excel Formulas",
+        "course_count": 8.0,
+        "avg_rating": 4.6125,
+        "avg_enrollment": 284113.625
+    },
+    {
+        "skill": "Data-Driven Decision-Making",
+        "course_count": 8.0,
+        "avg_rating": 4.6875,
+        "avg_enrollment": 378481.25
+    },
+    {
+        "skill": "Business Intelligence",
+        "course_count": 8.0,
+        "avg_rating": 4.675,
+        "avg_enrollment": 53409.75
+    },
+    {
+        "skill": "FinTech",
+        "course_count": 8.0,
+        "avg_rating": 4.675,
+        "avg_enrollment": 36131.25
+    },
+    {
+        "skill": "BlockChain",
+        "course_count": 8.0,
+        "avg_rating": 4.675,
+        "avg_enrollment": 44051.25
+    },
+    {
+        "skill": "Containerization",
+        "course_count": 8.0,
+        "avg_rating": 4.5428571429,
+        "avg_enrollment": 79872.7142857143
+    },
+    {
+        "skill": "Artificial Intelligence and Machine Learning (AI\/ML)",
+        "course_count": 8.0,
+        "avg_rating": 4.625,
+        "avg_enrollment": 114550.5
+    },
+    {
+        "skill": "Data Ethics",
+        "course_count": 8.0,
+        "avg_rating": 4.5875,
+        "avg_enrollment": 96014.125
+    },
+    {
+        "skill": "Cloud Infrastructure",
+        "course_count": 8.0,
+        "avg_rating": 4.6875,
+        "avg_enrollment": 107289.5
+    },
+    {
+        "skill": "Version Control",
+        "course_count": 8.0,
+        "avg_rating": 4.4375,
+        "avg_enrollment": 10268.5
+    },
+    {
+        "skill": "Data Pipelines",
+        "course_count": 8.0,
+        "avg_rating": 4.5375,
+        "avg_enrollment": 40581.8571428571
+    },
+    {
+        "skill": "Data Security",
+        "course_count": 7.0,
+        "avg_rating": 4.6428571429,
+        "avg_enrollment": 19134.0
+    },
+    {
+        "skill": "Problem Formulation for Generative AI",
+        "course_count": 7.0,
+        "avg_rating": 4.8,
+        "avg_enrollment": 19023.8333333333
+    },
+    {
+        "skill": "Project Planning",
+        "course_count": 7.0,
+        "avg_rating": 4.6714285714,
+        "avg_enrollment": 106373.6666666667
+    },
+    {
+        "skill": "Software As A Service",
+        "course_count": 7.0,
+        "avg_rating": 4.6571428571,
+        "avg_enrollment": 77217.5714285714
+    },
+    {
+        "skill": "Scripting",
+        "course_count": 7.0,
+        "avg_rating": 4.4857142857,
+        "avg_enrollment": 14261.0
+    },
+    {
+        "skill": "Data Cleansing",
+        "course_count": 7.0,
+        "avg_rating": 4.6142857143,
+        "avg_enrollment": 174460.4285714286
+    },
+    {
+        "skill": "Data Warehousing",
+        "course_count": 7.0,
+        "avg_rating": 4.6857142857,
+        "avg_enrollment": 36777.1666666667
+    },
+    {
+        "skill": "Database Design",
+        "course_count": 7.0,
+        "avg_rating": 4.6571428571,
+        "avg_enrollment": 107695.7142857143
+    },
+    {
+        "skill": "Statistical Analysis",
+        "course_count": 7.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 72867.8571428571
+    },
+    {
+        "skill": "Supply Chain Systems",
+        "course_count": 7.0,
+        "avg_rating": 4.6714285714,
+        "avg_enrollment": 102272.5714285714
+    },
+    {
+        "skill": "Financial Analysis",
+        "course_count": 7.0,
+        "avg_rating": 4.6142857143,
+        "avg_enrollment": 94589.5714285714
+    },
+    {
+        "skill": "Budget Management",
+        "course_count": 7.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 92511.4285714286
+    },
+    {
+        "skill": "Software Development",
+        "course_count": 7.0,
+        "avg_rating": 4.6571428571,
+        "avg_enrollment": 14377.75
+    },
+    {
+        "skill": "Query Languages",
+        "course_count": 7.0,
+        "avg_rating": 4.5857142857,
+        "avg_enrollment": 228309.4285714286
+    },
+    {
+        "skill": "Stakeholder Communications",
+        "course_count": 7.0,
+        "avg_rating": 4.7142857143,
+        "avg_enrollment": 112366.4285714286
+    },
+    {
+        "skill": "Amazon Web Services",
+        "course_count": 7.0,
+        "avg_rating": 4.6571428571,
+        "avg_enrollment": 76656.0
+    },
+    {
+        "skill": "Exploratory Data Analysis",
+        "course_count": 7.0,
+        "avg_rating": 4.6142857143,
+        "avg_enrollment": 128902.2857142857
+    },
+    {
+        "skill": "Agile Project Management",
+        "course_count": 6.0,
+        "avg_rating": 4.6666666667,
+        "avg_enrollment": 95939.8
+    },
+    {
+        "skill": "Data Governance",
+        "course_count": 6.0,
+        "avg_rating": 4.6,
+        "avg_enrollment": 33736.2
+    },
+    {
+        "skill": "Team Management",
+        "course_count": 6.0,
+        "avg_rating": 4.65,
+        "avg_enrollment": 107121.4
+    },
+    {
+        "skill": "C Programming Language Family",
+        "course_count": 6.0,
+        "avg_rating": 4.2666666667,
+        "avg_enrollment": 91008.75
+    },
+    {
+        "skill": "JavaScript",
+        "course_count": 6.0,
+        "avg_rating": 4.4666666667,
+        "avg_enrollment": 38867.4
+    },
+    {
+        "skill": "Serverless Computing",
+        "course_count": 6.0,
+        "avg_rating": 4.56,
+        "avg_enrollment": 132335.4
+    },
+    {
+        "skill": "Medical Terminology",
+        "course_count": 6.0,
+        "avg_rating": 4.8,
+        "avg_enrollment": 22811.5
+    },
+    {
+        "skill": "Object-Oriented Programming (OOP)",
+        "course_count": 6.0,
+        "avg_rating": 4.4833333333,
+        "avg_enrollment": 141564.6666666667
+    },
+    {
+        "skill": "Supervised Learning",
+        "course_count": 6.0,
+        "avg_rating": 4.75,
+        "avg_enrollment": 368150.5
+    },
+    {
+        "skill": "Data Validation",
+        "course_count": 6.0,
+        "avg_rating": 4.6833333333,
+        "avg_enrollment": 141379.6666666667
+    },
+    {
+        "skill": "Identity and Access Management",
+        "course_count": 6.0,
+        "avg_rating": 4.6833333333,
+        "avg_enrollment": 62761.3333333333
+    },
+    {
+        "skill": "Dashboard",
+        "course_count": 6.0,
+        "avg_rating": 4.4833333333,
+        "avg_enrollment": 240691.3333333333
+    },
+    {
+        "skill": "Tensorflow",
+        "course_count": 6.0,
+        "avg_rating": 4.6333333333,
+        "avg_enrollment": 288538.1666666667
+    },
+    {
+        "skill": "Database Management",
+        "course_count": 6.0,
+        "avg_rating": 4.55,
+        "avg_enrollment": 246591.2
+    },
+    {
+        "skill": "Development Environment",
+        "course_count": 6.0,
+        "avg_rating": 4.6833333333,
+        "avg_enrollment": 559083.6666666666
+    },
+    {
+        "skill": "Unsupervised Learning",
+        "course_count": 6.0,
+        "avg_rating": 4.6166666667,
+        "avg_enrollment": 61464.1666666667
+    },
+    {
+        "skill": "Business Process",
+        "course_count": 6.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 37121.6
+    },
+    {
+        "skill": "Audit",
+        "course_count": 6.0,
+        "avg_rating": 4.65,
+        "avg_enrollment": 96167.1666666667
+    },
+    {
+        "skill": "Extract",
+        "course_count": 6.0,
+        "avg_rating": 4.6333333333,
+        "avg_enrollment": 40481.8
+    },
+    {
+        "skill": "Load",
+        "course_count": 6.0,
+        "avg_rating": 4.6333333333,
+        "avg_enrollment": 40481.8
+    },
+    {
+        "skill": "Transform",
+        "course_count": 6.0,
+        "avg_rating": 4.6333333333,
+        "avg_enrollment": 40481.8
+    },
+    {
+        "skill": "GitHub",
+        "course_count": 5.0,
+        "avg_rating": 4.3,
+        "avg_enrollment": 12237.8
+    },
+    {
+        "skill": "",
+        "course_count": 2.0,
+        "avg_rating": 4.25,
+        "avg_enrollment": 9410.0
+    },
+    {
+        "skill": "Information Privacy",
+        "course_count": 5.0,
+        "avg_rating": 4.74,
+        "avg_enrollment": 131641.0
+    },
+    {
+        "skill": "Information Technology",
+        "course_count": 5.0,
+        "avg_rating": 4.8,
+        "avg_enrollment": 458455.4
+    },
+    {
+        "skill": "Competitive Analysis",
+        "course_count": 5.0,
+        "avg_rating": 4.76,
+        "avg_enrollment": 67813.6
+    },
+    {
+        "skill": "Data Processing",
+        "course_count": 5.0,
+        "avg_rating": 4.56,
+        "avg_enrollment": 156051.2
+    },
+    {
+        "skill": "Mobile Development",
+        "course_count": 5.0,
+        "avg_rating": 4.68,
+        "avg_enrollment": 105050.8
+    },
+    {
+        "skill": "Project Schedules",
+        "course_count": 5.0,
+        "avg_rating": 4.64,
+        "avg_enrollment": 118696.8
+    },
+    {
+        "skill": "Database Systems",
+        "course_count": 5.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 38090.4
+    },
+    {
+        "skill": "Data Architecture",
+        "course_count": 5.0,
+        "avg_rating": 4.72,
+        "avg_enrollment": 24807.6
+    },
+    {
+        "skill": "Data Entry",
+        "course_count": 5.0,
+        "avg_rating": 4.64,
+        "avg_enrollment": 347755.2
+    },
+    {
+        "skill": "Process Improvement",
+        "course_count": 5.0,
+        "avg_rating": 4.72,
+        "avg_enrollment": 126000.0
+    },
+    {
+        "skill": "Pivot Tables And Charts",
+        "course_count": 5.0,
+        "avg_rating": 4.62,
+        "avg_enrollment": 278204.2
+    },
+    {
+        "skill": "Asset Management",
+        "course_count": 5.0,
+        "avg_rating": 4.58,
+        "avg_enrollment": 104472.8
+    },
+    {
+        "skill": "Cloud Computing Security",
+        "course_count": 5.0,
+        "avg_rating": 4.74,
+        "avg_enrollment": 34153.8
+    },
+    {
+        "skill": "Quality Management",
+        "course_count": 5.0,
+        "avg_rating": 4.68,
+        "avg_enrollment": 106714.0
+    },
+    {
+        "skill": "Project Coordination",
+        "course_count": 5.0,
+        "avg_rating": 4.74,
+        "avg_enrollment": 146476.0
+    },
+    {
+        "skill": "Business Ethics",
+        "course_count": 5.0,
+        "avg_rating": 4.68,
+        "avg_enrollment": 30537.25
+    },
+    {
+        "skill": "Ethical Standards And Conduct",
+        "course_count": 5.0,
+        "avg_rating": 4.66,
+        "avg_enrollment": 123006.5
+    },
+    {
+        "skill": "Dashboard Creation",
+        "course_count": 5.0,
+        "avg_rating": 4.4,
+        "avg_enrollment": 64712.4
+    },
+    {
+        "skill": "Git (Version Control System)",
+        "course_count": 5.0,
+        "avg_rating": 4.4,
+        "avg_enrollment": 12138.0
+    },
+    {
+        "skill": "Prompt engineering",
+        "course_count": 5.0,
+        "avg_rating": 4.6,
+        "avg_enrollment": 10925.8
+    },
+    {
+        "skill": "CI\/CD",
+        "course_count": 5.0,
+        "avg_rating": 4.4,
+        "avg_enrollment": 9094.2
+    },
+    {
+        "skill": "Feature Engineering",
+        "course_count": 5.0,
+        "avg_rating": 4.5,
+        "avg_enrollment": 23377.2
+    },
+    {
+        "skill": "Relational Databases",
+        "course_count": 5.0,
+        "avg_rating": 4.68,
+        "avg_enrollment": 124639.8
+    },
+    {
+        "skill": "Data Presentation",
+        "course_count": 5.0,
+        "avg_rating": 4.62,
+        "avg_enrollment": 288188.0
+    },
+    {
+        "skill": "Data Collection",
+        "course_count": 5.0,
+        "avg_rating": 4.52,
+        "avg_enrollment": 123038.8
+    },
+    {
+        "skill": "Microsoft Azure",
+        "course_count": 5.0,
+        "avg_rating": 4.48,
+        "avg_enrollment": 9012.8
+    },
+    {
+        "skill": "Data Quality",
+        "course_count": 5.0,
+        "avg_rating": 4.7,
+        "avg_enrollment": 121892.2
+    }
+]

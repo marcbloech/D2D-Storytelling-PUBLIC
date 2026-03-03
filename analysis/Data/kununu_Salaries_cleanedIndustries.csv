@@ -1,0 +1,576 @@
+job_title,Industry,numeric_value,currency,lower_numeric_value,upper_numeric_value
+Supervisor,Unclassified,71700,CHF,53100,97900
+Niederlassungsleiter-in,Unclassified,110600,CHF,75300,177100
+Bauprojektleiter-in,Infrastructure,97600,CHF,74800,142800
+Teamleiter-in,Unclassified,96800,CHF,65700,146000
+Gebaeudetechniker-in,Infrastructure,85300,CHF,66600,120200
+Leiter-in-versicherungsleistungen,Insurance and pensions management,99200,CHF,64900.00000000001,164300
+Zahnmedizinische-r-fachangestellte-r,Medical and healthcare services,60500,CHF,37400,89900
+Zugbegleiter-in,Supply chain and transportation,66400,CHF,51600,89900
+Testingenieur-in,Unclassified,90200,CHF,66300,137400
+Partner-in,Professional services,212800,CHF,103700,394900
+Werkstudent-in,Unclassified,45400,CHF,25500,86600
+Inkasso-spezialist-in,Financial services and capital markets,74300,CHF,58000,104400
+Hardware-software-planer-in,Information and technology services,95700,CHF,45900,169600
+Hotelfachfrau-hotelfachmann,Accommodation food and leisure,58300,CHF,50600,70300
+Informatik-ingenieur-in,Information and technology services,104000,CHF,72600,155700
+Full-stack-developer,Information and technology services,90700,CHF,69600,133300
+Buchhalter-in,Unclassified,85400,CHF,59100,130900
+Medizintechniker-in,Medical and healthcare services,82400,CHF,67400,115000
+Sales-manager-in,Unclassified,98900,CHF,61900,161100
+Dolmetscher-in-uebersetzer-in,Professional services,89700,CHF,65900,138200
+Technische-r-leiter-in,Unclassified,97700,CHF,77200,140100
+Zahnaerztin-zahnarzt,Medical and healthcare services,111600,CHF,65200,210800
+Bodenleger-in,Infrastructure,64900.00000000001,CHF,53400,86800
+Koechin-koch,Accommodation food and leisure,61600,CHF,51100,79600
+Rangierbegleiter-in,Supply chain and transportation,65000,CHF,55600,80900
+Finanzanalyst-in,Financial services and capital markets,104100,CHF,69000,169600
+Hausverwalter-in,Real estate,75300,CHF,55600,120000
+Vertriebsingenieur-in,Unclassified,99100,CHF,72900,148300
+Internet-security-expert,Information and technology services,108600,CHF,77400,166700
+It-service-desk,Information and technology services,75300,CHF,58900,107300
+Assistent-in-kreditmanagement,Financial services and capital markets,71500,CHF,55300,104100
+Online-marketing-manager-in,Unclassified,83200,CHF,64500,124400
+Absolvent-in,Unclassified,72400,CHF,45400,125200
+Mitarbeiter-in-patientenadministration,Medical and healthcare services,70400,CHF,56200,94900
+Systemanalytiker-in,Information and technology services,95100,CHF,71800,149500
+Devops-engineer,Information and technology services,109200,CHF,80800,162400
+Metallbaukonstrukteur-in,Advanced manufacturing,77600,CHF,57500,106500
+Sap-hr-berater-in,Information and technology services,123400,CHF,88100,212200
+Bi-spezialist,Information and technology services,105700,CHF,75800,172400
+Steuerberater-in,Professional services,119800,CHF,67200,195700
+Softwareentwickler-in,Information and technology services,99700,CHF,73600,151200
+Leiter-in-e-marketing,Unclassified,121800,CHF,75200,193300
+Assistent-private-banking,Financial services and capital markets,75700,CHF,55400,105200
+Programmverantwortliche-r,Unclassified,129600,CHF,87000,203300
+Wirtschaftspruefer-in,Professional services,124700,CHF,84600,201300
+It-auditor-in,Information and technology services,94600,CHF,57800,150000
+Friseur-in,Professional services,49600,CHF,42300,62900
+Leiter-in-sicherheit,Unclassified,101900,CHF,67200,168100
+M-a-spezialist-in,Financial services and capital markets,99700,CHF,68600,147800
+Sportartikelverkaeufer-in,Retail and wholesale of consumer goods,55200,CHF,48100,67700
+Spengler-in,Infrastructure,71200,CHF,58800,93000
+Bauspezialist-in,Infrastructure,76800,CHF,63800,99600
+Werkzeugmacher-in,Advanced manufacturing,76500,CHF,65000,107900
+Raumpflege-fachperson,Real estate,52600,CHF,42300,71300
+Risikomanager-in,Unclassified,130199.99999999999,CHF,94500,201100
+Sap-fi-co-berater-in,Information and technology services,112800,CHF,88200,159000
+Banker-in,Financial services and capital markets,91500,CHF,49100,153700
+Zimmerin-zimmermann,Infrastructure,67500,CHF,57500,86100
+Kuechenchef-in,Accommodation food and leisure,75800,CHF,58200,109800
+Case-manager,Unclassified,95900,CHF,73800,140500
+Sap-systemspezialist-in,Information and technology services,96500,CHF,63000,148100
+Lagerist-in,Supply chain and transportation,59000,CHF,48200,79000
+Sps-software-ingenieur-in,Advanced manufacturing,84600,CHF,69700,111800
+Ehs-manager-in,Unclassified,112800,CHF,93700,153100
+Infrastruktur-spezialist-in,Information and technology services,98500,CHF,71800,156400
+It-berater-in,Information and technology services,104900,CHF,71500,163000
+Claims-manager,Insurance and pensions management,91500,CHF,58900,140200
+Facility-manager,Real estate,91400,CHF,70700,131600
+Nutzfahrzeugmechaniker-in,Supply chain and transportation,64500,CHF,52700,81700
+Hauswirtschaftliche-r-betriebsleiter-in,Accommodation food and leisure,79700,CHF,64900.00000000001,112000
+Hlk-ingenieur-in,Infrastructure,94800,CHF,73800,125400
+Umweltschutz-ingenieur-in,Unclassified,89000,CHF,76500,110000
+Projektleiter-in-elektrotechnik,Infrastructure,93800,CHF,77100,120800
+Produktentwickler-in,Unclassified,94400,CHF,67500,132700
+Tierpfleger-in,"Agriculture, forestry, and fishing",58500,CHF,41400,81000
+Automatiker-in,Advanced manufacturing,69900,CHF,57700,90300
+Hausmeister-in,Real estate,68200,CHF,54200,94300
+Frontend-entwickler-in,Information and technology services,85100,CHF,55600,134400
+Leiter-in-instandhaltung,Unclassified,96500,CHF,79900,132600
+Agenturleiter-in,Unclassified,138800,CHF,83500,222900
+Leiter-in-front-office,Unclassified,67500,CHF,56200,92400
+Redakteur-in,Professional services,81100,CHF,54000,126000
+Leiter-in-technischer-support,Information and technology services,110100,CHF,73800,158500
+Restaurantfachfrau-restaurantfachmann,Accommodation food and leisure,57200,CHF,50100,71500
+Betriebswirtschafter-in,Unclassified,103800,CHF,65500,169000
+Lehrer-in,Education and training,98400,CHF,68900,156200
+Logistikassistent-in,Supply chain and transportation,65400.00000000001,CHF,53800,87400
+Service-techniker-in,Unclassified,78100,CHF,66000,101900
+Vermoegensberater-in,Financial services and capital markets,103700,CHF,72500,155100
+Bueroangestellte-bueroangestellter,Unclassified,70600,CHF,51600,105700
+Logistiker-in,Supply chain and transportation,62400,CHF,51600,80400
+Giesser-in,Advanced manufacturing,64800,CHF,54800,83100
+Verkaeufer-in,Retail and wholesale of consumer goods,55400,CHF,44600,74700
+Kranfuehrer-in,Infrastructure,77700,CHF,68300,97400
+Technische-r-berater-in,Professional services,90800,CHF,69000,128900
+Hilfsarbeiter-in,Unclassified,54500,CHF,43900,73200
+Controller-in,Unclassified,102300,CHF,73400,156700
+Kuechenhilfe,Accommodation food and leisure,53100,CHF,44700,70400
+Grafikdesigner-in,Professional services,71500,CHF,51700,105300
+Asylkoordinator,Government and public sector,61200,CHF,52400,74800
+Fachfrau-fachmann-betreuung,Medical and healthcare services,64000,CHF,50200,86800
+Postbotin-postbote,Supply chain and transportation,62000,CHF,53700,76000
+Senior-business-analyst,Information and technology services,121600,CHF,103000,161500
+Service-ingenieur-in,Unclassified,88400,CHF,79500,103400
+Firmenkundenberater-in,Financial services and capital markets,111600,CHF,83000,179000
+Leistungsspezialist-in,Insurance and pensions management,73400,CHF,55100,98500
+Geruestbauer-in,Infrastructure,68100,CHF,56700,84600
+Geschaeftsfrau-geschaeftsmann,Unclassified,132400,CHF,70300,219500
+Informations-und-dokumentationsassistent-in,Professional services,71200,CHF,50700,105000
+Pflegeperson,Medical and healthcare services,74500,CHF,56900,111100
+Praktikant-in,Unclassified,29100,CHF,12800,57300
+Betreuer-in-mittagstisch,Education and training,65000,CHF,42900,96300
+Data-warehouse-entwickler-in,Information and technology services,110000,CHF,84200,161700
+Innenarchitekt-in,Professional services,75300,CHF,57600,111000
+Dozent-in,Education and training,106200,CHF,66600,178800
+Elektroinstallateur-in,Infrastructure,69800,CHF,60200,86300
+Restaurantleiter-in,Accommodation food and leisure,70000,CHF,55900,95200
+Leiter-in-planung,Unclassified,125300,CHF,96900,177300
+Sap-berater-in,Information and technology services,113500,CHF,82800,182500
+It-systemadministrator-in,Information and technology services,81200,CHF,58700,122600
+Galvaniker-in,Advanced manufacturing,64900.00000000001,CHF,53000,89100
+Apotheker-in,Medical and healthcare services,102300,CHF,69600,157200
+Softwarearchitekt-in,Information and technology services,135100,CHF,107700,189500
+Applikationsverantwortliche-r,Information and technology services,101500,CHF,78700,142900
+Pr-manager-in,Professional services,101300,CHF,70600,157600
+Werkleiter-in,Advanced manufacturing,125300,CHF,76500,207000
+Sicherheitsbeauftragte-r,Unclassified,83900,CHF,54400,131100
+Assistent-in,Unclassified,76000,CHF,57000,111000
+Verwaltungsangestellte-r,Unclassified,78100,CHF,55400,117400
+Polizeibeamtin-polizeibeamter,Government and public sector,88200,CHF,69400,123600
+Kfz-mechatroniker-in,Automotive and aerospace,69500,CHF,57000,88800
+Sachbearbeiter-in-banken-und-versicherungen,Financial services and capital markets,73200,CHF,57800,98800
+Head-of-user-experience-design,Information and technology services,123500,CHF,91300,182000
+Immobilienmakler-in,Real estate,93200,CHF,58500,153100
+Disponent-in,Supply chain and transportation,74500,CHF,60900,100400
+Biologin-biologe,Unclassified,93500,CHF,56700,156600
+Aussendienstmitarbeiter-in,Unclassified,86300,CHF,59500,135900
+Netzwerk-ingenieur-in,Information and technology services,98900,CHF,70400,145600
+Java-entwickler-in,Information and technology services,98100,CHF,62600,162800
+Flugzeugtechniker-in,Automotive and aerospace,74500,CHF,60800,103200
+Versicherungsberater-in,Insurance and pensions management,96300,CHF,43100,167400
+Zugverkehrsleiter,Supply chain and transportation,76700,CHF,60700,104700
+Ausbildungsleiter-in,Unclassified,95700,CHF,70800,141800
+Baumaschinenmechaniker-in,Infrastructure,71100,CHF,62400,89600
+Physiklaborant-in,Unclassified,71100,CHF,60300,89600
+Agent,Unclassified,60400,CHF,39900,87700
+Therapeut-in,Medical and healthcare services,78800,CHF,55700,120700
+Assistent-in-asset-management,Financial services and capital markets,76800,CHF,59000,111100
+Barkeeper-in,Accommodation food and leisure,53100,CHF,45100,71800
+Sanitaertechniker-in,Infrastructure,79300,CHF,63100,113800
+Kfz-mechaniker-in,Automotive and aerospace,67400,CHF,54200,90600
+Bauarbeiter-in,Infrastructure,76300,CHF,65700,102500
+Mediamatiker,Information and technology services,63800,CHF,53500,80200
+Stellvertretende-leiterin-stellvertretender-leiter,Unclassified,70900,CHF,54700,97200
+Strassenbauer-in,Infrastructure,72900,CHF,65400.00000000001,88200
+Laborant-in,Unclassified,74900,CHF,59800,102700
+Operations-manager-in,Unclassified,90700,CHF,58600,141900
+Industrielackierer-in,Advanced manufacturing,67200,CHF,56000,91500
+Holztechniker-in,Advanced manufacturing,84300,CHF,68200,118500
+Sanitaerinstallateur-in,Infrastructure,70600,CHF,58700,93200
+Aushilfe,Unclassified,52700,CHF,39000,73200
+Steuerberater-assistent-in,Professional services,64500,CHF,52300,90400
+It-supporter,Information and technology services,77900,CHF,57000,112300
+Supply-chain-manager-in,Supply chain and transportation,95600,CHF,63000,147100
+Marketingberater-in,Professional services,79600,CHF,58800,122400
+Wasserbautechniker-in,Infrastructure,74800,CHF,55800,106800
+Medizinische-r-codierer-in,Medical and healthcare services,90400,CHF,74900,123200
+Schulleiter-in,Education and training,130000,CHF,102700,190500
+Country-manager-in,Unclassified,110500,CHF,77800,174400
+Leiter-in-business-development,Unclassified,137500,CHF,84100,215800
+Industriemeister-in,Advanced manufacturing,86100,CHF,65200,123000
+Finanzberater-in,Financial services and capital markets,90500,CHF,46900,159700
+Administrator-in,Information and technology services,75100,CHF,52200,111600
+Mechatroniker-in,Advanced manufacturing,70000,CHF,48500,109600
+Software-berater-in,Information and technology services,88100,CHF,57400,132800
+2nd-level-support,Information and technology services,74200,CHF,57800,100600
+Fuehrungskraft,Unclassified,114600,CHF,67800,194300
+Produktionshelfer-in,Advanced manufacturing,61600,CHF,47500,87900
+Business-manager,Unclassified,110900,CHF,73400,175800
+Monteur-in,Unclassified,66800,CHF,53900,90100
+Vertriebsmitarbeiter-in,Unclassified,84900,CHF,49300,141500
+Lkw-mechaniker-in,Supply chain and transportation,67800,CHF,57500,85900
+Innovationsmanager-in,Unclassified,119700,CHF,86700,177500
+Rettungssanitaeter-in,Medical and healthcare services,81800,CHF,67700,110200
+Fahrer-in,Supply chain and transportation,63800,CHF,52900,85300
+Food-beverage-manager,Accommodation food and leisure,86000,CHF,61800,123200
+Ergotherapeut-in,Medical and healthcare services,80700,CHF,70500,100600
+User-experience-designer-in,Information and technology services,92500,CHF,65600,141800
+Erzieher-in,Education and training,53300,CHF,42500,77000
+Betriebsassistent-in,Unclassified,63600,CHF,59700,75400
+Kaufmaennische-r-assistent-in,Unclassified,70900,CHF,57200,97900
+Community-manager,Information and technology services,65800,CHF,47600,102800
+Lean-manager-in,Advanced manufacturing,93400,CHF,74000,136500
+Produktmanager-in,Unclassified,101700,CHF,72600,152000
+Gaertner-in,"Agriculture, forestry, and fishing",63800,CHF,53800,83200
+Leiter-in-marketing,Unclassified,116900,CHF,74600,183400
+Sicherheitstechniker-in,Unclassified,80300,CHF,66400,101200
+Serviceassistent-in,Unclassified,67200,CHF,53500,89900
+Lebensmittelverkaeufer-in,Retail and wholesale of consumer goods,55100,CHF,48700,68100
+Elektriker-in,Infrastructure,73200,CHF,59600,96400
+Operative-r-einkaeufer-in,Supply chain and transportation,76600,CHF,62900,100400
+Kita-leiter-in,Education and training,77600,CHF,64400.00000000001,105100
+Multimedia-produzent-in,Professional services,74500,CHF,50100,106100
+Geomatiker-in,Professional services,70900,CHF,56000,94800
+Ernaehrungsberater-in,Medical and healthcare services,81800,CHF,73000,101400
+Dachdecker-in,Infrastructure,69500,CHF,57400,95900
+Schweisser-in,Advanced manufacturing,68900,CHF,58900,92200
+Materialpruefer-in,Advanced manufacturing,66000,CHF,52400,97800
+Freelancer,Unclassified,81000,CHF,43600,130100
+Automatikmonteur,Advanced manufacturing,61200,CHF,53300,73500
+Rechtsanwaltsfachangestellte-r,Professional services,71700,CHF,55800,102900
+Change-manager,Professional services,114600,CHF,90100,167700
+Barista,Accommodation food and leisure,50100,CHF,41000,64300
+Schalter-mitarbeiter-in,Retail and wholesale of consumer goods,60700,CHF,52000,77500
+Heimleiter-in,Medical and healthcare services,126400,CHF,97200,195000
+Ingenieur-in,Unclassified,101300,CHF,76200,147500
+1st-level-support,Information and technology services,67900,CHF,57200,91000
+Liftmonteur-in,Infrastructure,72100,CHF,57500,92000
+Messtechniker-in,Advanced manufacturing,78600,CHF,65900,106100
+Hochbauingenieur-in,Infrastructure,90300,CHF,75100,118900
+Leiter-in-it-service,Information and technology services,118500,CHF,94400,170000
+Konstruktionsingenieur-in,Advanced manufacturing,73100,CHF,52800,104400
+Maschinentechniker-in,Advanced manufacturing,75700,CHF,58700,113600
+Leiter-in-vertrieb,Retail and wholesale of consumer goods,121200,CHF,76000,208000
+Business-unit-manager-in,Unclassified,132300,CHF,87600,214900
+Wirtschaftsingenieur-in,Professional services,97600,CHF,72100,143800
+Konditor-in,Production of consumer goods,61300,CHF,51700,76600
+Maler-in,Infrastructure,65200,CHF,56800,84400
+Serviceleiter-in,Unclassified,100900,CHF,71500,155800
+Plattenleger-in,Infrastructure,72700,CHF,60100,100000
+Metallbauer-in,Advanced manufacturing,67800,CHF,55600,91600
+Schichtfuehrer-in,Advanced manufacturing,74000,CHF,56100,106200
+Leiter-in-lagerwirtschaft,Supply chain and transportation,77100,CHF,61600,110900
+Haustechniker-in,Infrastructure,75100,CHF,59700,114500
+Sekretaer-in,Professional services,74000,CHF,54100,108000
+Kauffrau-kaufmann-fuer-bueromanagement,Professional services,66500,CHF,49200,96500
+Produktionsplaner-in,Advanced manufacturing,81200,CHF,64400.00000000001,112000
+Auszubildende-r,Unclassified,13900,CHF,8300,23600
+Automatisierungstechniker-in,Advanced manufacturing,85200,CHF,53100,129199.99999999999
+Leiter-in-projekt-management,Professional services,132700,CHF,101400,187100
+Immobilienbewirtschafter-in,Real estate,84400,CHF,67200,119200
+Journalist-in,Professional services,88500,CHF,58900,134200
+Gipser-in,Infrastructure,72400,CHF,62900,88400
+Chief-information-officer,Information and technology services,172300,CHF,109800,263400
+Sachbearbeiter-in-buchhaltung,Professional services,72000,CHF,59800,95000
+Konstrukteur-in,Advanced manufacturing,71000,CHF,53400,96000
+Gebaeudeplaner-in,Infrastructure,70500,CHF,57100,92600
+Facharbeiter-in-produktion,Advanced manufacturing,63200,CHF,47200,88500
+Projektingenieur-in,Unclassified,91100,CHF,74700,120600
+Arzt-und-spitalsekretaer-in,Medical and healthcare services,69200,CHF,58100,86500
+Software-qualitaetsmanager-in,Information and technology services,101800,CHF,75200,156300
+Applications-engineer,Information and technology services,100900,CHF,75000,149300
+Bademeister-in,Accommodation food and leisure,69200,CHF,50000,104400
+Oberaerztin-oberarzt,Medical and healthcare services,153400,CHF,124600,200800
+Technische-redakteurin-technischer-redakteur,Professional services,91700,CHF,76600,120000
+Treuhaender-in,Financial services and capital markets,95100,CHF,66300,140400
+Leiter-in-produktmanagement,Unclassified,134200,CHF,102200,196700
+Compliance-officer,Financial services and capital markets,112900,CHF,83400,176800
+Uhrmacher-in,Production of consumer goods,70400,CHF,57600,91400
+Edv-allrounder-in,Information and technology services,61700,CHF,46100,87700
+Tieraerztin-tierarzt,Medical and healthcare services,93800,CHF,60700,155200
+Industriemechaniker-in,Advanced manufacturing,68000,CHF,47900,111900
+Anwaeltin-anwalt,Professional services,128100,CHF,89400,196100
+Trader,Financial services and capital markets,128900,CHF,57900,235200
+Storenmonteur-in,Infrastructure,68000,CHF,56700,85500
+Chief-operating-officer,Unclassified,156200,CHF,95900,258100.00000000003
+Biologielaborant-in,Medical and healthcare services,81600,CHF,67900,104200
+Berufs-und-laufbahnberater-in,Professional services,81200,CHF,62100,115100
+Anlagenbetreiber-in,Energy technology and utilities,67200,CHF,57300,84300
+Security-mitarbeiter-in,Professional services,58900,CHF,46100,83300
+Labortechniker-in,Chemical and advanced materials,75900,CHF,64300,95400
+Diplomierte-pflegefachkraft,Medical and healthcare services,82500,CHF,67200,107500
+Leiter-in-produktion,Advanced manufacturing,83400,CHF,47700,137900
+Servicemonteur-in,Infrastructure,71100,CHF,56500,101600
+Oberflaechentechniker-in,Advanced manufacturing,69600,CHF,55300,95200
+Fleischereifachverkaeufer-in,Retail and wholesale of consumer goods,60600,CHF,55800,68400
+Anlageberater-in,Financial services and capital markets,120200,CHF,63000,204100
+Finanzwirt-in,Financial services and capital markets,94500,CHF,65900,144300
+Merchandiser-in,Retail and wholesale of consumer goods,61000,CHF,41700,89500
+Leiter-in-administration,Professional services,89800,CHF,67000,127300
+Elektrotechniker-in,Electronics,79500,CHF,66100,110100
+Hoergeraeteakustiker-in,Medical and healthcare services,77300,CHF,53100,115800
+Leitende-r-ingenieur-in,Unclassified,121000,CHF,96000,177400
+Exportfachfrau-exportfachmann,Supply chain and transportation,81200,CHF,67600,107700
+Vertriebsassistent-in,Retail and wholesale of consumer goods,70000,CHF,54200,98300
+Uvg-spezialist,Insurance and pensions management,94100,CHF,72500,128000
+Kaufmaennische-r-leiter-in,Professional services,133400,CHF,79100,220300
+Kurier-in,Supply chain and transportation,55400,CHF,44300,73300
+Webdesigner-in,Information and technology services,71700,CHF,52200,105800
+Contract-manager,Professional services,107500,CHF,86600,169000
+Elektroingenieur-in,Electronics,98400,CHF,75600,136700
+Gartenbauer,Agriculture,67600,CHF,50900,95200
+Sachbearbeiter-in-oeffentlicher-dienst,Government and public sector,71900,CHF,57300,96100
+Systemspezialist-in,Information and technology services,83200,CHF,60100,121000
+Toningenieur-in,Professional services,75800,CHF,55500,105100
+Analyst-in,Information and technology services,92900,CHF,64700,143700
+Front-office-manager,Accommodation food and leisure,66900,CHF,50900,93300
+Finanzcontroller-in,Professional services,110200,CHF,78700,169600
+Pflegeassistent-in,Medical and healthcare services,56400,CHF,45400,75300
+Event-manager-in,Professional services,76100,CHF,57200,107900
+Umzugshelfer-in,Supply chain and transportation,62900,CHF,51400,85200
+Kalkulator-in,Infrastructure,85800,CHF,66000,121600
+Leiter-in-technik,Unclassified,120300,CHF,80800,183500
+Pflege-ausbildner-in,Medical and healthcare services,92700,CHF,70500,130000
+Unternehmensberater-in,Professional services,122500,CHF,73500,212900
+Einzelhandelskauffrau-einzelhandelskaufmann,Retail and wholesale of consumer goods,55100,CHF,48000,67800
+Gabelstaplerfahrer-in,Supply chain and transportation,59600,CHF,50700,78200
+Strategie-manager-in,Professional services,122200,CHF,76000,188500
+Psychotherapeut-in,Medical and healthcare services,109100,CHF,93600,137000
+Bankkauffrau-bankkaufmann,Financial services and capital markets,75400,CHF,53400,107800
+Kuechenfachberater-in,Retail and wholesale of consumer goods,74900,CHF,57100,104200
+Sozialpaedagogin-sozialpaedagoge,Medical and healthcare services,82700,CHF,66100,113600
+Wissenschaftliche-r-mitarbeiter-in,Education and training,87800,CHF,62200,139600
+Leiter-in-marketingkommunikation,Professional services,115700,CHF,80600,174700
+Solartechniker-in,Energy technology and utilities,69000,CHF,60200,84800
+Automobilkauffrau-automobilkaufmann,Automotive and aerospace,85800,CHF,59700,132700
+Technische-r-projektleiter-in,Unclassified,105400,CHF,81200,143800
+Mediengestalter-in,Professional services,67400,CHF,51100,92800
+Netzelektriker-in,Energy technology and utilities,73800,CHF,58100,97600
+Karosseriebauer-in,Automotive and aerospace,70400,CHF,58500,93000
+Brand-manager-in,Production of consumer goods,98600,CHF,79900,140200
+Heilpaedagogin-heilpaedagoge,Medical and healthcare services,104600,CHF,73800,148800
+Pflegehelfer-in,Medical and healthcare services,55100,CHF,45700,72400
+Gebaeudereiniger-in,Professional services,56500,CHF,48500,72600
+Pilot-in,Supply chain and transportation,110800,CHF,60900,190200
+Product-owner-in,Information and technology services,116100,CHF,95100,163700
+Communications-manager,Professional services,95700,CHF,71100,136700
+Validierungsingenieur-in,Advanced manufacturing,100400,CHF,90800,118400
+Anwendungsentwickler-in,Information and technology services,78500,CHF,48100,125400
+Betriebsleiter-in,Unclassified,101500,CHF,65900,156300
+Aktuar-in,Insurance and pensions management,107900,CHF,81100,149700
+Videograf-in,Professional services,69800,CHF,53200,103600
+Lebensmittelingenieur-in,Production of consumer goods,72200,CHF,52700,101300
+Lackierer-in,Advanced manufacturing,64700,CHF,56000,85900
+Entwicklungsingenieur-in,Unclassified,96900,CHF,74200,134400
+Chief-technology-officer-cto,Information and technology services,149500,CHF,102900,244100
+Landwirt-in,Agriculture,68000,CHF,28900,113700
+Schlosser-in,Advanced manufacturing,69600,CHF,54300,101300
+Data-scientist,Information and technology services,105100,CHF,83200,151700
+Customer-service-manager-in,Retail and wholesale of consumer goods,72000,CHF,53500,103000
+Leiter-in-einzelhandelsmanagement,Retail and wholesale of consumer goods,75200,CHF,49800,114800
+Kabelmonteur-in,Telecommunications,74400,CHF,60000,99000
+Systemingenieur-in,Information and technology services,92200,CHF,68100,133700
+Chemielaborant-in,Chemical and advanced materials,76600,CHF,61400,102300
+Energieberater-in,Energy technology and utilities,97900,CHF,75400,137800
+Laborassistent-in,Medical and healthcare services,70200,CHF,54400,96600
+Barchef-in,Accommodation food and leisure,63200,CHF,53800,83400
+Handwerker-in,Infrastructure,71800,CHF,57700,102400
+Professor-in,Education and training,162400,CHF,141500,200500
+Filialleiter-in,Retail and wholesale of consumer goods,76000,CHF,55600,110900
+Art-director,Professional services,90900,CHF,69400,134200
+Medizinisch-technische-r-radiologieassistent-in,Medical and healthcare services,85400,CHF,71800,109900
+Hr-manager-in,Professional services,99000,CHF,70000,151000
+It-expert-in,Information and technology services,98000,CHF,65500,156100
+Lehrlingsausbildner-in,Education and training,84300,CHF,63800,120100
+Strategische-r-einkaeufer-in,Supply chain and transportation,104800,CHF,85000,146000
+Produktionsingenieur-in,Advanced manufacturing,82300,CHF,56500,127000
+Florist-in,Retail and wholesale of consumer goods,56100,CHF,47100,70600
+Airport-services-officer,Supply chain and transportation,55200,CHF,45500,77900
+Speditionsleiter-in,Supply chain and transportation,88300,CHF,61900,131100
+Verwalter-in,Real estate,90300,CHF,52700,149600
+Chemikant-in,Chemical and advanced materials,82600,CHF,65500,115000
+Flugbegleiter-in,Supply chain and transportation,45500,CHF,37000,58300
+Heizungsinstallateur-in,Infrastructure,71500,CHF,57700,99100
+Mitarbeiter-in-produktion,Advanced manufacturing,63100,CHF,48200,90700
+Operations-director,Unclassified,102800,CHF,71700,160800
+Creative-director,Professional services,99100,CHF,68500,156000
+Private-banker,Financial services and capital markets,124800,CHF,58300,219500
+Tischler-in,Production of consumer goods,67800,CHF,57000,88800
+Abteilungsleiter-in,Unclassified,107000,CHF,64599.99999999999,176900
+Techniker-in-fuer-heizungs-lueftungs-und-klimatechnik,Infrastructure,81800,CHF,69800,108100
+Ersatzteilverkaeufer-in,Retail and wholesale of consumer goods,64400.00000000001,CHF,52200,82200
+Pharma-assistent-in,Medical and healthcare services,60900,CHF,50900,77500
+Kauffrau-kaufmann-fuer-versicherungen-und-finanzanlagen,Insurance and pensions management,93400,CHF,52800,160700
+Manager-in,Unclassified,123400,CHF,80900,198300
+Berater-in,Professional services,102500,CHF,66800,160300
+Projektmanager-in,Professional services,99900,CHF,73100,146400
+Administrative-r-mitarbeiter-in,Professional services,72500,CHF,56500,101500
+Leiter-in-unternehmensentwicklung,Professional services,152500,CHF,105600,238800
+Sterilisationsfachfrau-sterilisationsfachmann,Medical and healthcare services,64400.00000000001,CHF,51000,81300
+Texter-in,Professional services,84600,CHF,62500,123100
+Werkstattmitarbeiter-in,Advanced manufacturing,69400,CHF,58400,89800
+Stabsstellenleiter-in,Unclassified,122600,CHF,78100,185700
+Gastronom-in,Accommodation food and leisure,65200,CHF,37300,100900
+Inbetriebsetzungsingenieur-in,Advanced manufacturing,91700,CHF,73700,124000
+Pr-assistent-in,Professional services,66900,CHF,44000,101600
+Qualitaetsmanager-in,Advanced manufacturing,89800,CHF,61600,138400
+Sales-administrator,Retail and wholesale of consumer goods,69100,CHF,53800,91300
+Chief-financial-officer,Professional services,167000,CHF,118900,257300
+Brandschutztechniker-in,Infrastructure,101400,CHF,82700,140600
+Augenoptikermeister-in,Medical and healthcare services,83100,CHF,64300,122200
+Leiter-in-logistik,Supply chain and transportation,89800,CHF,62800,135600
+Junior-auditor-in,Professional services,72500,CHF,59600,103900
+Steuerkommissaer-in,Government and public sector,92600,CHF,68200,144700
+Bauingenieur-in,Infrastructure,97300,CHF,68600,140900
+Koordinator-in,Unclassified,76500,CHF,58200,109700
+Pflegefachfrau-pflegefachmann,Medical and healthcare services,83400,CHF,67000,113000
+Terminmanager-in,Unclassified,85700,CHF,66600,121900
+Bauzeichner-in,Infrastructure,65800,CHF,53200,88600
+It-sales-manager,Information and technology services,87200,CHF,45800,146200
+Technische-r-kundenberater-in,Information and technology services,75900,CHF,58200,109700
+Specialist-compensation-benefits,Professional services,96300,CHF,74700,131800
+Qualitaetspruefer-in,Advanced manufacturing,71400,CHF,56700,96200
+Assistent-kundenberater-in,Retail and wholesale of consumer goods,68000,CHF,55500,94300
+Guest-relation-manager,Accommodation food and leisure,69200,CHF,50700,97100
+Fachverkaeufer-in-fuer-textilien-und-bekleidung,Retail and wholesale of consumer goods,52300,CHF,45500,67800
+Leiter-in-lehrlingswesen,Education and training,98400,CHF,70900,140900
+Call-center-agent,Professional services,56700,CHF,42800,78100
+Projektleiter-in-bauingenieurwesen,Infrastructure,116900,CHF,80800,168500
+Gleisbauer-in,Infrastructure,70700,CHF,61100,87900
+Vorsorgeberater-in,Insurance and pensions management,100600,CHF,51400,170200
+C-sharp-entwickler-in,Information and technology services,90800,CHF,66500,139100
+Fundraiser-in,Government and public sector,81400,CHF,61900,135700
+Hausdame-housekeeper,Accommodation food and leisure,55400,CHF,42700,78500
+Verwaltungssekretaer-in,Government and public sector,72900,CHF,58200,93300
+Sap-crm-berater-in,Information and technology services,89600,CHF,68500,144000
+Aerztin-arzt,Medical and healthcare services,141000,CHF,78700,232600
+Gefaengnisaufseher-in,Government and public sector,86500,CHF,75100,105000
+Maschinenmonteur-in,Advanced manufacturing,70300,CHF,57900,89400
+Hochbauzeichner-in,Infrastructure,70600,CHF,54300,96900
+Operator-in,Advanced manufacturing,70200,CHF,53700,99500
+Prozessmanager-in,Professional services,98000,CHF,72800,139400
+Lkw-fahrer-in,Supply chain and transportation,68800,CHF,60600,85500
+Fotograf-in,Professional services,63600,CHF,42300,94900
+Social-media-manager-in,Professional services,75300,CHF,56700,111700
+Datamanager,Information and technology services,88100,CHF,64400.00000000001,132200
+Legal-counsel,Professional services,129800.00000000001,CHF,95800,201400
+Industriekauffrau-industriekaufmann,Advanced manufacturing,63500,CHF,38200,103600
+Mechaniker-in,Advanced manufacturing,69400,CHF,55100,92600
+Chief-information-security-officer,Information and technology services,158100,CHF,130900,218300
+Senior-systems-engineer,Information and technology services,116800,CHF,101300,148400
+Sachbearbeiter-in-import-export,Supply chain and transportation,69800,CHF,57600,93600
+Leiter-in-personal,Professional services,113800,CHF,79100,173400
+3d-artist,Professional services,77300,CHF,63700,103000
+Buchbinder-in,Production of consumer goods,64000,CHF,51800,91400
+Servicemanager-in,Unclassified,113100,CHF,87100,160600
+Medizinische-r-fachangestellte-r-mfa,Medical and healthcare services,69100,CHF,53800,95200
+Sozialversicherungsangestellte-r,Insurance and pensions management,85100,CHF,69700,114100
+Content-manager-in,Professional services,77100,CHF,59100,113900
+Chefaerztin-chefarzt,Medical and healthcare services,237300,CHF,150600,395000
+Procurement-manager,Supply chain and transportation,103800,CHF,74200,151700
+Forscher-in,Education and training,85600,CHF,59600,129800.00000000001
+Betriebspraktiker,Advanced manufacturing,61900,CHF,50500,79800
+Informatiker-in,Information and technology services,85100,CHF,52900,133400
+Lokfuehrer-in,Supply chain and transportation,83300,CHF,69600,110600
+Hoteldirektor-in,Accommodation food and leisure,100500,CHF,65700,153000
+Sap-scm-berater-in,Information and technology services,105800,CHF,82000,152000
+Underwriter,Insurance and pensions management,91200,CHF,61300,135400
+Maurer-in,Infrastructure,74500,CHF,64900.00000000001,94500
+Sachbearbeiter-in-immobilienbewirtschaftung,Real estate,64099.99999999999,CHF,55700,77700
+Area-sales-manager-in,Retail and wholesale of consumer goods,106900,CHF,79700,166000
+Zusteller-in,Supply chain and transportation,57800,CHF,47100,76200
+Finanzbuchhalter-in,Professional services,85000,CHF,60600,133800
+Wirtschaftsinformatiker-in,Information and technology services,113200,CHF,85800,173500
+Business-analyst-in,Information and technology services,105900,CHF,80300,149600
+Maschinenbautechniker-in,Advanced manufacturing,80400,CHF,68000,103900
+Autolackierer-in,Automotive and aerospace,71300,CHF,58300,95900
+Maschineningenieur-in,Advanced manufacturing,94900,CHF,75700,123600
+Reiseberater-in,Accommodation food and leisure,63100,CHF,52800,80300
+Leiter-in-verkaufinnendienst,Retail and wholesale of consumer goods,91600,CHF,68500,135900
+Intensivpfleger-in,Medical and healthcare services,94600,CHF,80100,118700
+Leiter-in-kundendienst,Retail and wholesale of consumer goods,102100,CHF,67800,158300
+Marketing-manager-in,Professional services,87500,CHF,62900,129300.00000000001
+Stabsmitarbeiter-in,Unclassified,106000,CHF,78500,149000
+Manager-in-business-development,Professional services,108500,CHF,70500,174000
+Webentwickler-in,Information and technology services,76000,CHF,54900,111100
+Leiter-in-disposition,Supply chain and transportation,96000,CHF,76600,134700
+Sozialarbeiter-in,Medical and healthcare services,88800,CHF,69000,127200
+Inbetriebsetzungstechniker-in,Advanced manufacturing,76000,CHF,67600,98800
+Leiter-in-pflegedienst,Medical and healthcare services,105400,CHF,81200,145800
+Busfahrer-in,Supply chain and transportation,73300,CHF,64000,91000
+Leiter-in-buchhaltung,Professional services,113200,CHF,76800,176500
+Executive-assistant,Professional services,84800,CHF,64599.99999999999,124300
+Service-mitarbeiter-in-gastronomie,Accommodation food and leisure,54600,CHF,45800,72300
+Berufssoldat-in,Government and public sector,87700,CHF,45300,150900
+Drucker-in,Production of consumer goods,70400,CHF,54900,96900
+Verfahrenstechniker-in,Chemical and advanced materials,72300,CHF,53500,107400
+Zollbeamte-r,Government and public sector,75300,CHF,58700,109700
+Data-analyst,Information and technology services,96100,CHF,71900,141200
+Hardwareentwickler-in,Electronics,92200,CHF,65700,138500
+Hebamme,Medical and healthcare services,81600,CHF,68800,104300
+Key-account-manager-in,Retail and wholesale of consumer goods,110200,CHF,81500,167000
+Unternehmer-in,Unclassified,113500,CHF,50600,212300
+Leiter-in-facility-management,Real estate,112900,CHF,76700,167700
+Biotechnologin-biotechnologe,Chemical and advanced materials,83800,CHF,59800,120500
+Leiter-in-forschung-und-entwicklung,Unclassified,135400,CHF,95800,198300
+Leiter-in-after-sales,Retail and wholesale of consumer goods,107300,CHF,83300,161300
+Milchtechnologin-milchtechnologe,Production of consumer goods,66400,CHF,56100,86700
+Cam-techniker-in,Advanced manufacturing,80100,CHF,61000,115900
+Flottenmanager-in,Supply chain and transportation,67600,CHF,48500,98100
+E-commerce-manager-in,Retail and wholesale of consumer goods,91100,CHF,57200,140700
+Gesundheits-und-krankenpfleger-in,Medical and healthcare services,78600,CHF,57900,121200
+Dreher-in,Advanced manufacturing,71200,CHF,58000,94600
+Seilbahner,Supply chain and transportation,64500,CHF,46100,87300
+Leiter-in-software-entwicklung,Information and technology services,129100,CHF,95200,184700
+Baecker-konditor-in,Production of consumer goods,62100,CHF,53800,75600
+Treuhandsachbearbeiter,Financial services and capital markets,66900,CHF,55000,85000
+Einrichtungsfachberater-in,Retail and wholesale of consumer goods,62200,CHF,47500,82800
+Kundenberater-in,Retail and wholesale of consumer goods,73300,CHF,49700,107600
+Betriebstechniker-in,Advanced manufacturing,76600,CHF,64300,101600
+Arbeitsvorbereiter-in,Advanced manufacturing,76500,CHF,62300,105400
+Fitnesstrainer-in,Accommodation food and leisure,51200,CHF,41400,66900
+Erp-consultant,Information and technology services,100400,CHF,77300,145300
+Instruktor-in,Education and training,78100,CHF,59300,134900
+It-projektmanager-in,Information and technology services,113600,CHF,84600,169500
+Leiter-in-supply-chain,Supply chain and transportation,143300,CHF,103800,212300
+Leiter-in-marketing-und-verkauf,Retail and wholesale of consumer goods,138800,CHF,84900,235300
+Altenpfleger-in,Medical and healthcare services,57100,CHF,28400,91300
+Psychologin-psychologe,Medical and healthcare services,91100,CHF,69500,146100
+Trainee,Unclassified,55500,CHF,36600,97500
+C-plus-plus-entwickler-in,Information and technology services,97000,CHF,64599.99999999999,161400
+Recyclist,Infrastructure,64900.00000000001,CHF,52400,85300
+Bibliothekar-in,Education and training,77800,CHF,55200,121800
+Management-supporter,Professional services,85500,CHF,63800,125200
+Regulatory-affairs-specialist,Medical and healthcare services,106100,CHF,75000,162100
+Systemmanager-in,Information and technology services,111700,CHF,85100,160500
+Field-service-engineer,Advanced manufacturing,87000,CHF,75400,113800
+Prozessingenieur-in,Advanced manufacturing,97900,CHF,80100,132300
+Elektroniker-in,Electronics,66700,CHF,50300,94500
+Leiter-in-compliance,Financial services and capital markets,152400,CHF,100200,234600
+Mitarbeiter-in-werkhof,Infrastructure,68400,CHF,55500,89900
+Filmproduzent-in,Professional services,70500,CHF,50400,105800
+Marketingassistent-in,Professional services,67500,CHF,55800,90000
+Software-engineer,Information and technology services,98700,CHF,75700,145500
+Zweiradmechaniker-in,Retail and wholesale of consumer goods,60100,CHF,53000,74000
+Filialleiter-assistent-in,Retail and wholesale of consumer goods,60900,CHF,51900,76300
+Physiotherapeut-in,Medical and healthcare services,77000,CHF,62000,106100
+Portfolio-manager-in,Financial services and capital markets,123900,CHF,80800,198300
+Referent-in-unternehmensentwicklung,Professional services,125100,CHF,97900,209200
+Fachfrau-fachmann-gesundheit,Medical and healthcare services,64500,CHF,54300,82400
+Price-manager,Retail and wholesale of consumer goods,86600,CHF,65400.00000000001,122700
+Sap-applikationsentwickler-in,Information and technology services,111500,CHF,88700,170000
+Anlagenbauer-in,Advanced manufacturing,68400,CHF,55300,88200
+Chemiker-in,Chemical and advanced materials,96600,CHF,66100,148400
+Metzger-in,Production of consumer goods,65200,CHF,54500,85200
+Leiter-in-it,Information and technology services,122000,CHF,88300,190400
+Notarfachangestellte-r,Professional services,66500,CHF,48500,90100
+Leiter-in-qualitaetsmanagement,Advanced manufacturing,111800,CHF,80300,169400
+Kaufmaennische-r-angestellte-r,Professional services,70400,CHF,51700,100600
+Pharmareferent-in,Medical and healthcare services,87000,CHF,53700,135600
+Finanzplaner-in,Financial services and capital markets,122200,CHF,64099.99999999999,201800
+Prozesstechniker-in,Advanced manufacturing,85800,CHF,72300,114700
+Design-ingenieur-in,Advanced manufacturing,83600,CHF,57700,118700
+Coach,Professional services,99300,CHF,61100,168500
+Sachbearbeiter-in,Professional services,70000,CHF,56300,94300
+Speditionsfachfrau-speditionsfachmann,Supply chain and transportation,68800,CHF,51400,100000
+Scrum-master,Information and technology services,119200,CHF,97800,165800
+Kellner-in,Accommodation food and leisure,55200,CHF,47900,69900
+It-analyst-in,Information and technology services,100500,CHF,68700,162600
+Release-manager,Information and technology services,113400,CHF,78600,172700
+Leiter-in-konstruktion,Advanced manufacturing,111300,CHF,84800,154100
+Polier-in,Infrastructure,86800,CHF,70600,118100
+Category-manager,Retail and wholesale of consumer goods,97800,CHF,69900,148200
+Kleinkinderzieher-in,Education and training,58400,CHF,49300,73900
+Leiter-in-controlling,Professional services,128199.99999999999,CHF,89000,208100
+Gestalter-in-fuer-visuelles-marketing,Retail and wholesale of consumer goods,62200,CHF,54900,77300
+Php-entwickler-in,Information and technology services,76400,CHF,55800,119300
+Kaeltemonteur-in,Infrastructure,77100,CHF,59900,105600
+Sachbearbeiter-in-personal,Professional services,72500,CHF,57700,99000
+Kassierer-in,Retail and wholesale of consumer goods,52200,CHF,44200,68300
+Bankberater-in,Financial services and capital markets,84900,CHF,53400,133200
+Elektroplaner-in,Infrastructure,71200,CHF,59400,91200
+Operationstechniker-in,Medical and healthcare services,87200,CHF,73200,108400
+Technische-r-kauffrau-kaufmann,Advanced manufacturing,84700,CHF,66100,121400
+Geraetemonteur-in,Advanced manufacturing,68100,CHF,60400,81700
+Requirements-engineer,Information and technology services,110400,CHF,92800,159400
+Recruiter-in,Professional services,81600,CHF,57200,125600
+Baecker-in,Production of consumer goods,61300,CHF,51200,77400
+Paketzusteller-in,Supply chain and transportation,61000,CHF,53900,75600
+Augenoptiker-in,Medical and healthcare services,65400.00000000001,CHF,50700,85900
+Asset-manager,Financial services and capital markets,112200,CHF,80400,180000
+Sachbearbeiter-in-vertriebsinnendienst,Retail and wholesale of consumer goods,70500,CHF,56900,96300
+Forschungsingenieur-in,Unclassified,97800,CHF,73900,146200
+Berufskraftfahrer-in,Supply chain and transportation,60000,CHF,46700,90000
+Leiter-in-personalentwicklung,Professional services,108000,CHF,71400,173200

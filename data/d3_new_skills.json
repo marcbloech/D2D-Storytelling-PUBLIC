@@ -1,0 +1,129 @@
+{
+    "new_skills": [
+        {
+            "skill": "Strategy and Operations",
+            "prop_2025": 9.870388833499502,
+            "count": 99
+        },
+        {
+            "skill": "Probability & Statistics",
+            "prop_2025": 6.181455633100698,
+            "count": 62
+        },
+        {
+            "skill": "Generative AI",
+            "prop_2025": 5.483549351944168,
+            "count": 55
+        },
+        {
+            "skill": "Programming Principles",
+            "prop_2025": 5.18444666001994,
+            "count": 52
+        },
+        {
+            "skill": "Organizational Development",
+            "prop_2025": 3.788634097706879,
+            "count": 38
+        },
+        {
+            "skill": "Prompt Engineering",
+            "prop_2025": 3.589232303090728,
+            "count": 36
+        },
+        {
+            "skill": "ChatGPT",
+            "prop_2025": 3.389830508474576,
+            "count": 34
+        },
+        {
+            "skill": "Computer Programming Tools",
+            "prop_2025": 3.290129611166501,
+            "count": 33
+        },
+        {
+            "skill": "Mathematical Theory & Analysis",
+            "prop_2025": 3.090727816550349,
+            "count": 31
+        },
+        {
+            "skill": "Prompt Patterns",
+            "prop_2025": 2.991026919242273,
+            "count": 30
+        },
+        {
+            "skill": "Research and Design",
+            "prop_2025": 2.7916251246261217,
+            "count": 28
+        },
+        {
+            "skill": "Statistical Programming",
+            "prop_2025": 2.6919242273180455,
+            "count": 27
+        },
+        {
+            "skill": "Data Analysis Software",
+            "prop_2025": 2.59222333000997,
+            "count": 26
+        },
+        {
+            "skill": "Design and Product",
+            "prop_2025": 2.4925224327018944,
+            "count": 25
+        },
+        {
+            "skill": "Artificial Intelligence",
+            "prop_2025": 2.4925224327018944,
+            "count": 25
+        },
+        {
+            "skill": "People Analysis",
+            "prop_2025": 2.3928215353938187,
+            "count": 24
+        },
+        {
+            "skill": "Business Psychology",
+            "prop_2025": 2.293120638085743,
+            "count": 23
+        },
+        {
+            "skill": "Large Language Models",
+            "prop_2025": 2.1934197407776668,
+            "count": 22
+        },
+        {
+            "skill": "Theoretical Computer Science",
+            "prop_2025": 2.0937188434695915,
+            "count": 21
+        },
+        {
+            "skill": "Artificial Intelligence (AI)",
+            "prop_2025": 1.9940179461615155,
+            "count": 20
+        },
+        {
+            "skill": "Data Visualization Software",
+            "prop_2025": 1.8943170488534395,
+            "count": 19
+        },
+        {
+            "skill": "General Accounting",
+            "prop_2025": 1.794616151545364,
+            "count": 18
+        },
+        {
+            "skill": "Chain of Thought Prompting",
+            "prop_2025": 1.5952143569292123,
+            "count": 16
+        },
+        {
+            "skill": "Data Manipulation",
+            "prop_2025": 1.5952143569292123,
+            "count": 16
+        },
+        {
+            "skill": "Supply Chain and Logistics",
+            "prop_2025": 1.5952143569292123,
+            "count": 16
+        }
+    ]
+}

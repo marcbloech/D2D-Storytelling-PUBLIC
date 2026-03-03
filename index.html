@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Die sich wandelnde Landschaft der Kompetenzen</title>
+<style>
+body {
+    max-width: 1200px; /* Increased to accommodate both columns better */
+    margin: 0px auto;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    padding: 20px;
+}
+
+#container {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    min-height: 500px; /* Ensure minimum height for container */
+}
+
+#sections {
+    flex: 0 0 340px; /* Fixed width, don't grow, don't shrink */
+    max-width: 340px;
+}
+
+/* Add styling for section divs - increased spacing between sections */
+#sections > div {
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Special styling for section headings */
+#sections h2 {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 2px solid #e2e2e2;
+}
+
+/* Ensure last section has proper spacing at the bottom */
+#sections > div:last-child {
+    margin-bottom: 100px;
+    border-bottom: none;
+}
+
+/* Highlight active section for better visibility */
+#sections > div.graph-scroll-active {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-left: -15px;
+    margin-right: -15px;
+    border-radius: 5px;
+    border-left: 3px solid #3498db;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+#graph {
+    flex: 1; /* Take remaining space */
+    min-width: 450px; /* Minimum width for graph */
+    height: 500px; 
+    position: sticky;
+    top: calc(50vh - 250px);
+    margin-left: 0; /* Remove margin as we're using flexbox gap */
+    float: none; /* Remove float as we're using flexbox */
+}
+
+/* Update the media query for better responsive behavior */
+@media (max-width: 925px) {
+    #container {
+        flex-direction: column; /* Stack elements vertically */
+    }
+    
+    #sections, #graph {
+        flex: 0 0 100%; /* Take full width */
+        max-width: 100%; /* Override max-width */
+        min-width: 0; /* Allow shrinking below minimum width */
+    }
+    
+    #graph {
+        order: -1; /* Place graph above text on small screens */
+        position: relative; /* Remove sticky positioning on small screens */
+        top: 0;
+        height: auto;
+        min-height: 400px; /* Ensure minimum height for the graph */
+        margin-bottom: 40px; /* Add space between graph and text */
+    }
+}
+
+/* Add a new intermediate breakpoint for medium screens */
+@media (min-width: 926px) and (max-width: 1100px) {
+    #sections {
+        flex: 0 0 300px; /* Slightly smaller width for text */
+    }
+    
+    #graph {
+        min-width: 400px; /* Slightly smaller minimum width */
+    }
+}
+
+/* Add styles for axes if needed */
+.axis-label {
+    font-size: 12px;
+    fill: #555;
+}
+
+/* Tooltip styling */
+.tooltip {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    pointer-events: none;
+    font-size: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    max-width: 200px;
+    z-index: 1000;
+}
+
+.tooltip strong {
+    color: #333;
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+/* Reference lines styling */
+.ref-line {
+    stroke: #ccc;
+    stroke-width: 1;
+    stroke-dasharray: 4,4;
+    opacity: 0.5;
+}
+
+.y-axis .tick text { /* Style skill labels */
+    font-size: 11px;
+    fill: #333;
+}
+
+.x-axis .tick text {
+     font-size: 10px;
+     fill: #333;
+}
+
+.x-axis path, .x-axis line, .y-axis path, .y-axis line {
+    stroke: #ccc;
+}
+
+/* Hide SVG when inactive */
+svg.inactive { /* Added this class */
+    opacity: 0;
+    pointer-events: none; /* Prevent interaction when hidden */
+}
+
+.skill-line-increasing {
+    stroke: #2ecc71;
+}
+
+.skill-line-decreasing {
+    stroke: #e74c3c;
+}
+
+.skill-dot {
+    cursor: pointer;
+}
+
+.skill-label {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    pointer-events: none;
+}
+
+.chart-title {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bold;
+}
+
+/* Section heading styles */
+#sections h3 {
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+#sections h4 {
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+#sections p {
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* Add more space between paragraphs that follow headings */
+#sections h2 + p, #sections h3 + p, #sections h4 + p {
+    margin-top: 18px;
+}
+
+/* Add space for strong text elements to make them stand out */
+#sections strong {
+    color: #222;
+}
+
+/* New York Times-style header styling */
+.report-header {
+    text-align: center;
+    margin-bottom: 60px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.report-title {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+}
+
+.report-subtitle {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.report-byline {
+    font-size: 14px;
+    margin-top: 24px;
+    color: #767676;
+}
+
+/* Update graph positioning for vertical centering */
+#graph {
+    margin-left: 40px;
+    width: 500px;
+    position: sticky;
+    /* Position from top = 50% of viewport height minus half of element height */
+    top: calc(50vh - 250px); 
+    float: right;
+    height: 500px;
+}
+
+@media (max-width: 925px) {
+    #graph {
+        width: 100%;
+        margin-left: 0px;
+        float: none;
+    }
+
+    #sections {
+        width: 100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- New York Times-style header -->
+<div class="report-header">
+    <h1 class="report-title">Die sich wandelnde Landschaft der Kompetenzen in einer digitalen Wirtschaft</h1>
+    <div class="report-subtitle">Eine Analyse, wie Technologie die erforderlichen Fähigkeiten der Arbeitskräfte branchenübergreifend verändert</div>
+    <div class="report-byline">Von P.G. (Anonymized), T.B. (Anonymized), C.K. (Anonymized) & Marc Blöchlinger</div>
+    <div class="report-byline">09.05.2025</div>
+</div>
+
+
+<div id="container">
+    <div id="graph">
+       <div id="tooltip" class="tooltip" style="opacity: 0;"></div>
+    </div>
+    <div id="sections">
+        <div>
+             <!-- Internal: Section Intro (Index 0) -->
+            <h3>Einführung</h3>
+            <p>Das Fundament des Arbeitsmarktes verschiebt sich schneller denn je. Technologien, die vor wenigen Jahren noch Science-Fiction waren, gestalten heute ganze Branchen um, und die Fähigkeiten, die zum Erfolg benötigt werden, befinden sich in ständigem Wandel.
+            Generative KI, die in den letzten Jahren den grossen Durchbruch hatte, ist vielleicht das eindrucksvollste Beispiel dafür, dass Arbeitsabläufe sich radikal verändern und scheinbar über Nacht neue Kompetenzen erfordert werden. Dabei spielen aber auch «traditionellere» Fähigkeiten wie Resilienz, sowie analytisches und kreatives Denken noch immer eine wichtige Rolle und werden von Arbeitgebern stark nachgefragt, wie der WEF Future of Jobs Report 2025 aussagt.
+            <p></p>
+            <p>Inmitten dieses Wandels stehen Berufstätige sowie auch Studierende vor einer entscheidenden Frage: </p>
+            <p></p><strong>Welche Fähigkeiten sind jetzt wirklich wichtig, und welche werden die Zukunft bestimmen – was ist besonders lukrativ?</strong></p>
+        </div>
+
+        <!-- add gap between sections -->
+
+
+        <div>
+             <!-- Internal: Section Data (Index 1) -->
+            <h3>Die Daten - Coursera, Kununu, Jobs.ch</h3>
+            <p>Um den Nebel des Hypes zu durchschauen, braucht es fundierte Daten. Wir haben zu diesem Zweck drei zentrale Datensätze untersucht. Zunächst haben wir Kursdaten von Coursera, einer führenden Online-Lernplattform, analysiert und Trends von 2021 bis 2025 verglichen, um zu sehen, wie sich der Lernfokus verändert hat. </p>
+            <p>Zweitens haben wir Gehalts- und Brancheninformationen von Kununu, einer beliebten Arbeitgeberbewertungsplattform, analysiert, um zu verstehen, welche Jobs (& Fähigkeiten) in der Schweiz einen höheren Marktwert erzielen. Später werden wir zudem noch Erkenntnisse aus der Analyse von Stellenbeschreibungen von Jobs.ch einbeziehen, um zu sehen, wonach Arbeitgeber aktiv suchen. Unser Ziel dieser Analyse: die Verbindung zwischen Lerntrends, Marktwert und Arbeitgebernachfrage herzustellen und die Fähigkeiten zu identifizieren, die in den kommenden Jahren am wahrscheinlichsten Dividenden abwerfen werden.</p>
+            <p>Unsere Reise beginnt dort, wo das Lernen heute oft beginnt: <strong><em>online</em></strong>.</p>
+        </div>
+
+        <div> <!-- Internal: Section Skill Increase (Index 2) -->
+            <h2>Kapitel 1: Der Wandel im Lernfokus (2021-2025)</h2>
+            <p>Online-Lernplattformen wie Coursera dienen als riesige Echtzeit-Laboratorien für die Nachfrage nach Fähigkeiten. Durch den Vergleich der relativen Häufigkeit von Skills in Kursbeschreibungen zwischen 2021 und 2025 können wir bedeutende Verschiebungen bei den Prioritäten der Lernenden aufdecken.</p>
+            <h4>Die Aufsteiger: Analytik und Kognitive Fähigkeiten im Fokus</h4>
+            <p>Der auffälligste Trend ist die <strong>stark steigende Nachfrage nach analytischen und kognitiven Fähigkeiten</strong>. Kurse zur <strong>Datenanalyse</strong> verzeichneten den grössten proportionalen Anstieg ihrer Nennung auf der Plattform.</p>
+            <p>Dicht dahinter folgen Fähigkeiten wie <strong>kritisches Denken</strong>, <strong>Business Analyse</strong>, <strong>Kommunikation</strong> und <strong>Problemlösung</strong>. Auch Führungskompetenzen bleiben sehr gefragt. Diese grundlegenden, breit anwendbaren Fähigkeiten scheinen im digitalen Zeitalter noch wichtiger zu werden.</p>
+        </div>
+
+         <div> <!-- Internal: Section Skill Decrease (Index 3) -->
+            <h4>Die Absteiger: Spezifische Technologien und traditionelle Fähigkeiten</h4>
+            <p>Auf der anderen Seite sehen wir einen relativen Rückgang bei einigen sehr spezifischen technischen Fähigkeiten wie <strong>Tensorflow</strong> oder auch allgemeineren Themen wie <strong>Blockchain</strong>.</p>
+            <p>Interessanterweise nahm auch die Nennung von <strong>"Writing"</strong> ab, was möglicherweise auf den zunehmenden Einsatz von KI-Schreibassistenten oder eine Verlagerung hin zu visuellerer Kommunikation hindeutet. Ebenfalls weniger prominent wurden spezifische Software (<strong>Microsoft Excel</strong>) oder Hardware-nahe Bereiche wie <strong>Mobile Development</strong>.</p>
+            <p>Dieser Wandel spiegelt möglicherweise eine Verschiebung von sehr spezialisierten technischen Kursen hin zu breiteren, grundlegenderen und übertragbaren Fähigkeiten wider, die für die Anpassung an eine sich schnell verändernde Technologielandschaft entscheidend sind.</p>
+        </div>
+
+        <div> <!-- Internal: Section New Skills (Index 4) -->
+            <h4>Die KI-Revolution: Neue Fähigkeiten im Fokus</h4>
+            <p>Besonders interessant ist die Entstehung völlig neuer Fähigkeiten, die 2021 noch nicht in den Kursbeschreibungen zu finden waren. Hier zeigt sich der massive Einfluss der KI-Revolution besonders deutlich: Fähigkeiten wie <strong>Prompt Engineering</strong>, <strong>ChatGPT</strong> und <strong>Generative AI</strong> sind innerhalb weniger Jahre zu essentiellen Kompetenzen geworden.</p>
+            <p>Die Visualisierung links zeigt die 15 wichtigsten neu aufgekommenen Fähigkeiten, sortiert nach ihrer Häufigkeit in den Kursen. Bemerkenswert ist, dass nicht nur technische KI-Fähigkeiten neu hinzugekommen sind, sondern auch strategische und operative Kompetenzen wie <strong>Strategy and Operations</strong> sowie grundlegende analytische Fähigkeiten wie <strong>Probability & Statistics</strong> verstärkt nachgefragt werden.</p>
+            <p>Dies unterstreicht die Bedeutung einer ganzheitlichen Entwicklung von Fähigkeiten: Während KI-spezifische Kompetenzen zweifellos wichtig sind, bleiben fundierte analytische und strategische Fähigkeiten unerlässlich.</p>
+        </div>
+
+        <div> <!-- Internal: Section Skill Distribution (Index 5) -->
+            <h4>Die Verteilung der Skills: Ratings und Popularität</h4>
+            <p>Es geht aber nicht nur darum, was die Menschen lernen, sondern auch darum, wie sie die Qualität der Lernerfahrung wahrnehmen und wo sie viel Mehrwert sehen. Ein interessanter Blickwinkel hierauf ist, wie die Anzahl der Reviews im Verhältnis zu den angemeldeten Studenten sich entwickelt – Skills mit überdurchschnittlich vielen (positiven) Reviews in den damit verbundenen Kursen würden für besonders begeisterte Lernende sprechen und auf hochqualitative Bereiche hindeuten.</p>
+            <p>Die <strong>blauen Blasen</strong> in der Visualisierung links zeigen Skills, die überdurchschnittliche Bewertungen haben, aber vergleichsweise niedrige Teilnehmerzahlen aufweisen. Diese könnten besonders interessante Opportunities darstellen - Fähigkeiten, die von denjenigen, die sie erlernt haben, als wertvoll eingestuft werden, aber noch nicht im Mainstream angekommen sind.</p>
+            <p>Es wird deutlich, dass zukunftsgerichtete Skills wie "Prompt Patterns", oder "Large Language Models" hier dominieren.</p>
+        </div>
+
+        <div> <!-- Internal: Kununu Skills Intro (Index 5) -->
+            <h2>Kapitel 2: Kununu Skills</h2>
+            <p>Im Anschluss an die Auswertung von Lerntrends auf digitalen Plattformen wurde untersucht, wie sich bestimmte Kompetenzen auf das Gehaltsniveau in der Schweiz auswirken. Als Datengrundlage dienten unsere von Kununu gescrapten Gehaltsangaben.</p>
+            <h4>Methodik der Analyse und Ergebnisse Individuelle Löhne</h4>
+            <p>Die Löhne waren jeweils für einen einzelnen Job angegeben, was uns mehrere hundert einzelne Werte gab. Um diese vergleichbar zu machen haben wir die Jobs auf verschiedene Industrien zugeteilt. Damit konnten wir verschiedene Trends identifizieren. Das Ziel der Auswertung bestand darin, Zusammenhänge zwischen Berufsprofilen und deren durchschnittlichen Vergütung aufzuzeigen.</p>
+            <h3>Top 15 Jobs nach Durchschnittsgehalt</h3>
+            <p>Wenn man sich die bestbezahlten Jobs im Datensatz anschaut, fällt sofort auf: ganz oben stehen klassische Führungs- und Spezialistenrollen. Chefärzt:innen, Partner:innen in Beratungen und C-Level-Funktionen wie CIO oder CFO verdienen teils deutlich über 150'000 Franken im Jahr. Auch Professor:innen und leitende Ärzt:innen sind unter den Top 15, wie die Grafik links zeigt.</p>
+            <p>Diese Ergebnisse sind wenig überraschend – sie zeigen im Grunde nur, dass man mit viel Erfahrung und Verantwortung gut verdient. Für unsere Analyse ist das aber nur bedingt interessant. Denn die meisten dieser Rollen erreicht man erst nach 15 oder 20 Jahren Berufserfahrung, mit entsprechender Ausbildung und oft auch Personalverantwortung. Das sagt wenig darüber aus, welche Fähigkeiten heute wichtig sind, wenn man seine Karriere aufbauen oder neu ausrichten möchte.</p>
+            <p>Spannender ist deshalb der Blick auf die Branchen: In welchen Bereichen werden überdurchschnittliche Löhne gezahlt – unabhängig davon, ob jemand schon ganz oben in der Hierarchie steht oder nicht?</p>
+        </div>
+
+        <div> <!-- Internal: Branch Results (Index 6) -->
+            <h4>Ergebnisse für Branchen</h4>
+            <p>Hier zeigt sich ein deutlich klareres Bild. Besonders gut bezahlt werden Jobs in der IT- und Softwarebranche, im Finanzsektor, in der Industrie sowie in der Unternehmensberatung. Diese Branchen haben nicht nur ein hohes Lohnniveau, sondern auch viele Einstiegs- und Entwicklungsmöglichkeiten, sei es als Analyst:in, Entwickler:in, Consultant oder Projektleiter:in.</p>
+            <p>Was dabei auffällt: Genau diese Branchen überschneiden sich mit den Skills, die wir im ersten Kapitel als wachstumsstark identifiziert haben. Datenanalyse, kritisches Denken, digitale Tools, Strategie und Kommunikation – all das sind Fähigkeiten, die sowohl auf Lernplattformen wie Coursera stark gefragt sind, als auch im Arbeitsmarkt gut entlohnt werden.</p>
+            
+            <h3>Grafik 1: Branchenübersicht – Zukunftsrelevanz</h3>
+            <p>Die erste Grafik zeigt auf einen Blick, welche Branchen gleichzeitig gut bezahlt, häufig vertreten und zukunftsrelevant sind. Auf der y-Achse ist das durchschnittliche Gehalt dargestellt, auf der x-Achse wie häufig ein Jobtitel in der jeweiligen Branche im Datensatz vorkommt. Die Grösse der Kreise steht für die geschätzte Zukunftsrelevanz der Branche.</p>
+            <p>Besonders auffällig ist der Bereich Information and Technology Services, der nicht nur das höchste Gehaltsniveau erreicht, sondern auch mit Abstand am häufigsten vertreten ist und gleichzeitig eine grosse Zukunftsbubble aufweist. Ebenfalls stark positioniert sind Financial Services, Professional Services sowie der Bereich Medical and Healthcare Services. Diese Branchen kombinieren ein überdurchschnittliches Gehalt mit einer gewissen Vielfalt an Jobtiteln – was sie auch für Berufseinsteiger:innen oder Quereinsteiger:innen interessant macht.</p>
+            <p>Weniger attraktiv erscheinen dagegen Branchen wie Agriculture oder Telecommunications, die eher niedrige Gehälter aufweisen und nur geringe Zukunftsrelevanz zeigen. Insgesamt deutet die Darstellung darauf hin, dass gerade die Kombination aus Technologiebezug, wirtschaftlicher Bedeutung und Skalierbarkeit ein guter Indikator für attraktive Branchenperspektiven ist.</p>
+        </div>
+
+        <div> <!-- Internal: Future Score Chart (Index 7) -->
+            <h3>Grafik 2: Zukunftsorientierte Branchen (Zukunfts-Score)</h3>
+            <p>Die zweite Grafik fasst die Erkenntnisse in einem sogenannten "Zukunfts-Score" zusammen, einer kombinierten Kennzahl aus Gehaltsniveau und Häufigkeit. Je höher der Score, desto mehr spricht für die langfristige Attraktivität der Branche.</p>
+            <p>Ganz oben stehen hier, wenig überraschend, erneut Information and Technology Services, dicht gefolgt von Professional Services. Auch Financial Services sowie Advanced Manufacturing und Healthcare schneiden stark ab. Diese Auswertung zeigt klar, dass sich Zukunftsfähigkeit nicht auf eine einzige Branche beschränkt, sondern verschiedene Bereiche umfasst – vor allem dort, wo Technologie, Daten, Beratung und Infrastruktur zusammenspielen. Branchen wie Education, Insurance oder Retail liegen im Mittelfeld, während Agriculture oder Fishing mit sehr niedrigen Scores abschneiden.</p>
+            <p>Die Visualisierung hilft dabei, den Blick von Einzelrollen hin zu ganzen Sektoren zu lenken – und macht deutlich, wo sich Weiterbildung und Spezialisierung auch in Zukunft lohnen dürften.</p>
+        </div>
+
+        <div> <!-- Internal: Jobs.ch Introduction (Index 8) -->
+            <h2>Kapitel 3: Jobs.ch</h2>
+            <p>Schlussendlich zeigt der Blick auf den Arbeitsmarkt weitere Trends. Dazu wurden mehrere Tausend Anzeigen auf dem Jobsportal Jobs.ch gescrappt, um ein möglich holistische Betrachtung der Angebotsseite zu erhalten.</p>
+            <h4>Grafik 1:</h4>
+            <p>Zuerst wurde die Gesamtanzahl der Jobausschreibungen in einzelnen Industrien untersucht. Durch die Analyse der Angebotsseite des Jobmarktes können Schlüsse auf die bestehende Nachfrage nach Arbeitsnehmendenprofilen gezogen werden.</p>
+        </div>
+
+        <div> <!-- Internal: Jobs.ch Top Industries Analysis (Index 9) -->
+            <p>Bei diesem Vergleich fällt sofort auf, dass insbesondere im Medizin- und Gesundheitswesen besonders viel Nachfrage herrscht. Dieser Befund deckt sich auch mit aktuellen Studien vom BAG und KPMG, die insbesondere bei der Pflege einen grossen Fachkräftemangel feststellen.<sup>1</sup> Letztere Studie identifiziert zudem eine erhöhte Nachfrage von Arbeitgebenden aus dem IT-Sektor, was sich in unseren Daten auch widerspiegelt (IT: Rang 2).</p>
+            <br><br>
+            <p><sup>1</sup> <small></small>
+                <a href="https://kpmg.com/ch/de/branchen/gesundheitswesen/fachkraeftemangel-gesundheitswesen.html" target="_blank">KPMG Studie zum Fachkräftemangel</a>, <br> 
+                <a href="https://www.bag.admin.ch/dam/bag/de/dokumente/nat-gesundheitspolitik/agenda-grundversorgung/faktenblatt-agenda-grundversorgung.pdf.download.pdf/Faktenblatt-Agenda-Grundversorgung.pdf" target="_blank">BAG Faktenblatt zur Grundversorgung</a>
+            </small></p>
+        </div>
+
+        <div> <!-- Internal: Jobs.ch Bottom Industries Analysis (Index 10) -->
+            <p>Am wenigsten ausgeschrieben wurde aus den Bereichen «Chemie und fortschrittliche Materialien», «Unterkunft, Essen und Freizeit», sowie «Produktion von Konsumgütern».</p>
+           
+        </div>
+
+        <div> <!-- Internal: Jobs.ch Required Skills Analysis - Introduction (Index 12) -->
+            <h4>Grafik 2:</h4>
+            <p>Weiter wurden die häufigsten vorkommenden Fähigkeiten, die von Arbeitgebern vorausgesetzt werden, analysiert.</p>
+        </div>
+
+        <div> <!-- Internal: Jobs.ch Required Skills Analysis - Soft Skills (Index 13) -->
+            <p>Besonders oft werden Fähigkeiten genannt, die in Verbindung mit persönlichen Verhaltensweisen stehen. So wurde <strong>Flexibilität</strong> als häufigste Eigenschaft in den Stellenanzeigen genannt, sowie <strong>Teamfähigkeit</strong> auf Platz 3 und <strong>Kommunikationsfähigkeit</strong> auf Platz 6.</p>
+        </div>
+
+        <div> <!-- Internal: Jobs.ch Required Skills Analysis - Technical Skills (Index 14) -->
+            <p>Neben den Soft Skills werden auch technische Fähigkeiten häufig nachgefragt. Zu den wichtigsten gehören <strong>Microsoft Excel</strong> bzw. der generelle Umgang mit MS Office. Auch die sichere Anwendung von <strong>SAP</strong> wurde in knapp 100 von 2000 Stellenanzeigen genannt.</p>
+        </div>
+
+        <div> <!-- Internal: Jobs.ch Top Coursera Skills Analysis (Index 15) -->
+            <h4>Grafik 3:</h4>
+            <p>Um weitere Indizien dafür zu finden, welche Skills zukünftig gefragt sein werden, wurden die Stellenanzeigen nach den Top 20 Fähigkeiten, welche aus dem Coursera Daten-Set extrahiert wurden, gesucht.</p>
+            <p>Im Vergleich zu der vorherigen Analyse wird hier noch deutlicher, dass insbesondere bei den Skills in Bezug auf die persönlichen Verhaltensweisen (Soft Skills) bei besonders vielen Jobs nachgefragt wird. So zum Beispiel Fähigkeiten wie «Zusammenarbeit», «Planung», «Führung» und «Kommunikation». Die Hard Skills «marketing», «python» oder «programmieren», welche sich in den Top 20 Fähigkeiten des Coursera Datensets wiederfinden, sind dabei weniger oft genannt worden. Dieser Trend ist womöglich zurückzuführen auf die steigende Wichtigkeit von Soft Skills im Zeitalter von KI, wie es beispielsweise das World Economic Forum aufzeigt.</p>
+        </div>
+
+        <div> <!-- Internal: Jobs.ch Skills by Industry Analysis (Index 16) -->
+            <h4>Grafik 4:</h4>
+            <p>Schlussendlich wurde analysiert, welche Skills in welchen Branchen besonders wichtig sind. Dies wird in dieser Grafik dargestellt als Prozentsatz der Stellenanzeigen einer spezifischen Branche, die den relevanten Skill nachfragen.</p>
+            <p>Schnell ersichtlich ist, dass «Zusammenarbeit» branchenübergreifend nachgefragt wird, besonders in der Immobilienbranche und dem Medizin- bzw. Gesundheitswesen. Auch andere Soft Skills wie «Planung», «Führung» und «Kommunikation» werden über diverse Branchen übergreifend nachgefragt.</p>
+            <p>Im Gegensatz dazu fragen einzelne Branchen stark nach spezifischen Skills nach, die andere weniger oft nennen. So zum Beispiel «Marketing» im Detail- und Grosshandel, sowie «Buchhaltung» in der Immobilienbranche.</p>
+        </div>
+
+
+
+    </div>
+</div>
+
+<script src="https://d3js.org/d3.v4.min.js"></script>
+<script src="https://d3js.org/d3-scale-chromatic.v1.min.js"></script>
+<script src="graph-scroll.js"></script>
+
+<!-- Load chart scripts -->
+<script src="Charts/flowchart.js"></script>
+<script src="Charts/skillChangeChart.js"></script>
+<script src="Charts/heatmapChart.js"></script>
+<script src="Charts/scatterplotChart.js"></script>
+<script src="Charts/newSkillsChart.js"></script>
+<script src="Charts/slopegraphChart.js"></script>
+<script src="Charts/bubbleChart.js"></script>
+<script src="Charts/barChart.js"></script>
+<script src="Charts/barchart_Top_Earners.js"></script>
+<script src="Charts/treemapChart.js"></script>
+<script src="Charts/topSkillsBarChart.js"></script>
+<script src="Charts/courseraSkillsBarChart.js"></script>
+<script src="Charts/heatmap_skills_jobpostings.js"></script>
+
+
+<script>
+
+// --- Global Helper function to clear SVG ---
+function clearSVG(svgContainer) {
+    // Prevent error if container is not yet defined or removed
+    if (svgContainer && !svgContainer.empty()) {
+         svgContainer.selectAll("*").remove();
+    } else {
+        // console.warn("Attempted to clear an empty or non-existent SVG container.");
+    }
+}
+
+// Add this function to arrange labels without overlap
+function arrangeLabelPositions(labels, originalYPositions, padding = 15) {
+    // Sort labels by their original y-position
+    const labelData = labels.nodes().map((node, i) => ({
+        node: node,
+        originalY: originalYPositions[i],
+        y: originalYPositions[i]
+    }));
+    
+    labelData.sort((a, b) => a.originalY - b.originalY);
+    
+    // Adjust positions to prevent overlap
+    for (let i = 1; i < labelData.length; i++) {
+        const prev = labelData[i-1];
+        const current = labelData[i];
+        const prevHeight = prev.node.getBBox().height;
+        
+        const minY = prev.y + prevHeight + padding;
+        if (current.y < minY) {
+            current.y = minY;
+        }
+    }
+    
+    // Apply adjusted positions
+    labelData.forEach(item => {
+        d3.select(item.node)
+            .transition()
+            .duration(500)
+            .attr("y", item.y);
+    });
+}
+
+
+///////////////// CHARTS ///////////////////////
+// --- Main Visualization Setup ---
+
+function resetChartAnimationStates() {
+    // Reset animation flags for all charts
+    hasAnimated = false;
+    jobPostingsHeatmapAnimated = false;
+    // You could also reset other chart states here if needed
+}
+
+
+function initialize() {
+    var graphContainer = d3.select('#graph');
+    var containerWidth = graphContainer.node().offsetWidth;
+    var containerHeight = 500; // Keep consistent height
+
+    // Clear the graph container initially
+    graphContainer.html('');
+
+    // Create SVG for D3 charts
+    var svg = graphContainer
+        .append('svg')
+        .attr('width', containerWidth)
+        .attr('height', containerHeight)
+        .attr('id', 'd3-svg');
+
+    // --- Load Skill Data ---
+    d3.json("data/d3_skill_change.json", function(error, skillData) {
+        if (error) {
+            console.error("Error loading d3_skill_change.json:", error);
+            // Optionally display an error message in the graph area
+            svg.classed('inactive', false) // Make SVG visible for error message
+               .append("text").text("Error loading skill data.")
+               .attr("x", 20).attr("y", 50).attr("fill", "red");
+            skillData = { increasing: [], decreasing: [] }; // Provide empty data to prevent further errors
+            // return; // Could return here, but letting graphScroll initialize might be better
+        }
+        if (!skillData || !skillData.increasing || !skillData.decreasing) {
+             console.error("Skill data is malformed.");
+             svg.classed('inactive', false) // Make SVG visible for error message
+                .append("text").text("Skill data is malformed.")
+                .attr("x", 20).attr("y", 50).attr("fill", "red");
+             skillData = { increasing: [], decreasing: [] }; // Provide empty data
+        }
+
+
+        ////////// SECTION DEFINITIONS (Now depends on loaded data) //////////
+        var sectionTypes = [
+            // Index 0: Intro with WEF Heatmap
+            { type: 'd3', id: 'd3-svg', chart: 'heatmap' },
+            // Index 1: Die Daten (Flowchart)
+            { type: 'd3', id: 'd3-svg', chart: 'flowchart' },
+            // Index 2: Kapitel 1 / Increasing Skills - changed to slopegraph
+            { type: 'd3', id: 'd3-svg', chart: 'slopegraph', mode: 'increasing', data: skillData },
+            // Index 3: Decreasing Skills - changed to slopegraph with both modes
+            { type: 'd3', id: 'd3-svg', chart: 'slopegraph', mode: 'both', data: skillData },
+            // Index 4: New Skills
+            { type: 'd3', id: 'd3-svg', chart: 'newSkills' },
+            // Index 5: Skill Distribution (Scatterplot)
+            { type: 'd3', id: 'd3-svg', chart: 'scatterplot' },
+            // Index 6: Kununu Skills Intro with Top Earners barchart
+            { type: 'd3', id: 'd3-svg', chart: 'topearners' },
+            // Index 7: Branch Results with Overview Chart
+            { type: 'd3', id: 'd3-svg', chart: 'bubble' },
+            // Index 8: Future Score Chart
+            { type: 'd3', id: 'd3-svg', chart: 'futurescorebar' },
+            // Index 9: Jobs.ch Intro with treemap of job postings
+            { type: 'd3', id: 'd3-svg', chart: 'treemap' },
+            // Index 10: Jobs.ch Top Industries Highlight
+            { type: 'd3', id: 'd3-svg', chart: 'treemap', highlightMode: 'top' },
+            // Index 11: Jobs.ch Bottom Industries Highlight
+            { type: 'd3', id: 'd3-svg', chart: 'treemap', highlightMode: 'bottom' },
+            // Index 12: Jobs.ch Required Skills Analysis - Introduction 
+            { type: 'd3', id: 'd3-svg', chart: 'topSkills', highlightMode: null },
+            // Index 13: Jobs.ch Required Skills Analysis - Soft Skills
+            { type: 'd3', id: 'd3-svg', chart: 'topSkills', highlightMode: 'softSkills' },
+            // Index 14: Jobs.ch Required Skills Analysis - Technical Skills
+            { type: 'd3', id: 'd3-svg', chart: 'topSkills', highlightMode: 'technicalSkills' },
+            // Index 15: Jobs.ch Top Coursera Skills Analysis
+            { type: 'd3', id: 'd3-svg', chart: 'courseraSkills', highlightMode: 'mentioned' },
+            // Index 16: Jobs.ch Skills by Industry Analysis
+            { type: 'd3', id: 'd3-svg', chart: 'jobPostingsHeatmap' }
+        ];
+
+        // Initialize GraphScroll *after* data is loaded (or error handled)
+        var gs = d3.graphScroll()
+            .container(d3.select('#container'))
+            .graph(d3.selectAll('#graph'))
+            .sections(d3.selectAll('#sections > div'))
+            .offset(400); // Adjust offset as needed
+
+        var previousIndex = -1; // Variable to track the previous section index
+        var slopegraphState = null; // Tracks the current state of the slopegraph (null, 'increasing', or 'both')
+
+        gs.on('active', function(i) {
+                // --- Safety Check ---
+                if (i >= sectionTypes.length) {
+                    console.warn("GraphScroll index out of bounds:", i);
+                    return;
+                }
+                
+                // Define activeSection first
+                var activeSection = sectionTypes[i];
+                var svgElement = d3.select('#d3-svg');
+
+                // Reset animation states when moving between sections
+                if (previousIndex !== i) {
+                    resetChartAnimationStates();
+                }
+                            
+                // AFTER defining activeSection, check if we need to reset slopegraph state
+                if (activeSection.chart !== 'slopegraph' && (slopegraphState === 'increasing' || slopegraphState === 'both')) {
+                    slopegraphState = null;
+                }
+
+                // --- Reset styles if scrolling away from section 2 ---
+                // Optional: If you want bars to revert immediately when scrolling away
+                // if (previousIndex === 2 && i !== 2) {
+                //     // Redraw or reset styles if needed, though redrawing on activation might be sufficient
+                // }
+
+                // Manage transitions between D3 and PNG
+                if (activeSection.type === 'd3') {
+                    d3.selectAll('.chart-container.active').classed('active', false);
+                    setTimeout(function() {
+                        svgElement.classed('inactive', false);
+
+                        // --- Call appropriate draw function ---
+                        if (activeSection.chart === 'heatmap') {
+                            drawHeatmap(svgElement, containerWidth, containerHeight, true);
+                        } else if (activeSection.chart === 'flowchart') {
+                            drawFlowchart(svgElement, containerWidth, containerHeight);
+                        } else if (activeSection.chart === 'slopegraph') {
+                            // Special handling for slopegraph transitions between modes
+                            if (activeSection.mode === 'increasing' && slopegraphState === 'both') {
+                                // Going backward: remove decreasing skills
+                                removeSlopegraphDecreasing(svgElement);
+                                slopegraphState = 'increasing';
+                            } 
+                            else if (activeSection.mode === 'both' && slopegraphState === 'increasing') {
+                                // Going forward: add decreasing skills to existing chart
+                                addSlopegraphDecreasing(svgElement, containerWidth, containerHeight, activeSection.data);
+                                slopegraphState = 'both';
+                            }
+                            else {
+                                // Initial draw or redraw if needed
+                                drawSlopegraph(svgElement, containerWidth, containerHeight, activeSection.data, activeSection.mode);
+                                slopegraphState = activeSection.mode;
+                            }
+                        } else if (activeSection.chart === 'newSkills') {
+                            // Load and draw new skills data
+                            d3.json("data/d3_new_skills.json", function(error, data) {
+                                if (error) {
+                                    console.error("Error loading new skills data:", error);
+                                    return;
+                                }
+                                drawNewSkillsChart(svgElement, containerWidth, containerHeight, data.new_skills);
+                                
+                                // Add highlight transition after initial draw without redrawing
+                                setTimeout(function() {
+                                    const aiSkills = ['ChatGPT', 
+                                        'Generative AI', 
+                                        'Prompt Engineering', 
+                                        'Prompt Patterns', 
+                                        'Artificial Intelligence',
+                                        "Large Language Models",
+                                        "Artificial Intelligence (AI)",
+                                        "Chain of Thought Prompting",
+                                    ];
+                                    
+                                    // Transition bars
+                                    svgElement.selectAll(".bar")
+                                        .transition()
+                                        .duration(800)
+                                        .attr("fill", d => aiSkills.includes(d.skill) ? "#4a90e2" : "#cccccc");
+                                    
+                                    // Transition y-axis labels
+                                    svgElement.selectAll(".y-axis text")
+                                        .transition()
+                                        .duration(800)
+                                        .style("font-weight", d => aiSkills.includes(d) ? "bold" : "normal")
+                                        .style("fill", d => aiSkills.includes(d) ? "#000" : "#666");
+                                    
+                                    // Transition course count labels
+                                    svgElement.selectAll(".course-count")
+                                        .transition()
+                                        .duration(800)
+                                        .style("fill", d => aiSkills.includes(d.skill) ? "#666" : "#999");
+                                }, 2000);
+                            });
+                        } else if (activeSection.chart === 'scatterplot') {
+                            // New scatterplot chart
+                            drawScatterplot(svgElement, containerWidth, containerHeight);
+                        } else if (activeSection.chart === 'bubble') {
+                            // Bubble chart for branch overview
+                            drawBubbleChart(svgElement, containerWidth, containerHeight);
+                        } else if (activeSection.chart === 'topearners') {
+                            // Top earners bar chart
+                            drawBarChart_TopEarners(svgElement, containerWidth, containerHeight);
+                        } else if (activeSection.chart === 'futurescorebar') {
+                            // Future score bar chart
+                            drawBarChart_FutureScore(svgElement, containerWidth, containerHeight);
+                        } else if (activeSection.chart === 'topSkills') {
+                            // Top skills in job postings chart
+                            drawTopSkillsBarChart(svgElement, containerWidth, containerHeight, activeSection.highlightMode);
+                        } else if (activeSection.chart === 'courseraSkills') {
+                            // Coursera skills in job postings chart
+                            drawCourseBarsChart(svgElement, containerWidth, containerHeight, activeSection.highlightMode);
+                        } else if (activeSection.chart === 'treemap') {
+                            // Load data only once if needed
+                            if (!treemapData) {
+                                d3.json("data/d3_industries_jobPostings.json", function(error, data) {
+                                    if (error) {
+                                        console.error("Error loading job postings data:", error);
+                                        return;
+                                    }
+                                    
+                                    // Draw the treemap for the first time
+                                    drawTreemap(svgElement, containerWidth, containerHeight, data);
+                                    
+                                    // Apply highlighting if specified in this section
+                                    if (activeSection.highlightMode) {
+                                        setTimeout(() => {
+                                            highlightTreemapIndustries(svgElement, activeSection.highlightMode);
+                                        }, 1000);
+                                    }
+                                });
+                            } else {
+                                // If treemap already exists, just update the highlighting
+                                if (activeSection.highlightMode) {
+                                    highlightTreemapIndustries(svgElement, activeSection.highlightMode);
+                                } else {
+                                    resetTreemapHighlighting(svgElement);
+                                }
+                            }
+                        }
+
+                        else if (activeSection.chart === 'jobPostingsHeatmap') {
+                            drawJobPostingsHeatmap(svgElement, containerWidth, containerHeight, true);
+                        }
+
+
+
+                        // Add other D3 charts here
+                    }, 400); // Delay slightly for PNG fade out
+
+
+                }
+
+                previousIndex = i; // Update previous index at the end
+            });
+
+        // --- Set Initial State ---
+        function setInitialState() {
+            // Ensure SVG exists before trying to select/modify it
+             var svgElement = d3.select('#d3-svg');
+             if (svgElement.empty()) {
+                 console.error("SVG element not found for initial state.");
+                 return;
+             }
+
+            const initialSectionIndex = 0; // Or determine based on URL hash, etc.
+             if (initialSectionIndex >= sectionTypes.length) return; // Safety
+
+            const initialSection = sectionTypes[initialSectionIndex];
+
+            if (initialSection.type === 'd3') {
+                svgElement.classed('inactive', false);
+                // Call the appropriate draw function for the initial D3 chart
+                 if (initialSection.chart === 'flowchart') {
+                     drawFlowchart(svgElement, containerWidth, containerHeight);
+                 } else if (initialSection.chart === 'scatterplot') {
+                     drawScatterplot(svgElement, containerWidth, containerHeight);
+                 } else if (initialSection.chart === 'bubble') {
+                     drawBubbleChart(svgElement, containerWidth, containerHeight);
+                 }
+            }
+        }
+        setInitialState(); // Call after graph-scroll setup
+
+    }); // End of d3.json callback
+}
+
+// --- Helper function to add decreasing skills to existing slopegraph ---
+function addSlopegraphDecreasing(svgContainer, width, height, data) {
+    // Update chart title
+    svgContainer.select(".chart-title")
+        .text("Changing Skills Demand (2021-2025)")
+        .transition()
+        .duration(500);
+    
+    // Get the existing scales and margins from the current chart structure
+    const margin = {top: 40, right: 160, bottom: 40, left: 160};
+    const chartWidth = width - margin.left - margin.right;
+    const chartHeight = height - margin.top - margin.bottom;
+    
+    // Find the chart group and extract scales
+    const chartG = svgContainer.select("g");
+    const yScale = d3.scaleLinear()
+        .domain([0, d3.max([...data.increasing, ...data.decreasing], d => Math.max(d.prop_2021, d.prop_2025))])
+        .range([chartHeight, 0])
+        .nice();
+        
+    const xScale = d3.scalePoint()
+        .domain(['2021', '2025'])
+        .range([0, chartWidth]);
+    
+    // Create a group for decreasing skills
+    const decreasingGroup = chartG.append("g")
+        .attr("class", "decreasing-skills");
+        
+    // Draw lines for decreasing skills with animation
+    decreasingGroup.selectAll(".skill-line-decreasing")
+        .data(data.decreasing)
+        .enter()
+        .append("path")
+        .attr("class", "skill-line skill-line-decreasing")
+        .attr("d", d => d3.line()
+            .x((v, i) => xScale(i === 0 ? '2021' : '2025'))
+            .y(v => yScale(v))
+            ([d.prop_2021, d.prop_2025]))
+        .attr("stroke", "#e74c3c")
+        .attr("stroke-width", 2)
+        .attr("fill", "none")
+        .attr("opacity", 0)
+        .transition()
+        .duration(800)
+        .attr("opacity", 0.8)
+        .delay((d, i) => i * 50);
+        
+    // Add circles for data points (decreasing)
+    const years = ['2021', '2025'];
+    years.forEach(year => {
+        decreasingGroup.selectAll(`.dot-decreasing-${year}`)
+            .data(data.decreasing)
+            .enter()
+            .append("circle")
+            .attr("class", `skill-dot dot-decreasing-${year}`)
+            .attr("cx", xScale(year))
+            .attr("cy", d => yScale(d[`prop_${year}`]))
+            .attr("r", 4)
+            .attr("fill", "#e74c3c")
+            .attr("opacity", 0)
+            .transition()
+            .duration(800)
+            .attr("opacity", 0.8)
+            .delay((d, i) => i * 50 + 400);
+    });
+    
+    const TOP_LABELS_TO_SHOW = 5; // Adjust this number as needed
+    
+    // Sort decreasing skills by their 2025 value (descending)
+    const sortedDecreasing = [...data.decreasing].sort((a, b) => b.prop_2025 - a.prop_2025);
+    
+    // Create a set of skill names that should have visible labels
+    const topDecreasingSkills = new Set(sortedDecreasing.slice(0, TOP_LABELS_TO_SHOW).map(d => d.skill));
+    
+    // Add skill labels for decreasing skills
+    const decreasingLabels = decreasingGroup.selectAll(".skill-label-decreasing")
+        .data(data.decreasing)
+        .enter()
+        .append("text")
+        .attr("class", "skill-label skill-label-decreasing")
+        .attr("x", xScale('2025') + 10)
+        .attr("y", d => yScale(d.prop_2025))
+        .attr("dy", "0.3em")
+        .text(d => d.skill)
+        .attr("font-size", "11px")
+        .attr("fill", "#e74c3c")
+        .attr("opacity", 0)
+        .classed("always-visible", d => topDecreasingSkills.has(d.skill)); // Add class to identify top skills
+    
+    // Animate in only the top labels
+    decreasingLabels.filter(d => topDecreasingSkills.has(d.skill))
+        .transition()
+        .duration(800)
+        .attr("opacity", 0.9)
+        .delay((d, i) => i * 50 + 600);
+    
+    // Rest of the function remains the same
+    // Animate in only the top labels
+    decreasingLabels.filter(d => topDecreasingSkills.has(d.skill))
+        .transition()
+        .duration(800)
+        .attr("opacity", 0.9)
+        .delay((d, i) => i * 50 + 600)
+        .on("end", function() {
+            // Add this to arrange labels after they appear
+            arrangeLabelPositions(
+                svgContainer.selectAll(".skill-label-decreasing"),
+                data.decreasing.map(d => yScale(d.prop_2025)),
+                15
+            );
+        });
+    
+    // Add legend item for decreasing skills
+    const legend = chartG.select(".legend");
+    legend.append("rect")
+        .attr("x", 0)
+        .attr("y", 20)
+        .attr("width", 0) // Start at 0 width
+        .attr("height", 12)
+        .attr("fill", "#e74c3c")
+        .transition()
+        .duration(500)
+        .attr("width", 12); // Animate to full width
+        
+    legend.append("text")
+        .attr("x", 20)
+        .attr("y", 30)
+        .text("Decreasing")
+        .attr("font-size", "12px")
+        .attr("opacity", 0)
+        .transition()
+        .duration(500)
+        .attr("opacity", 1);
+    
+    // Add tooltip functionality for new elements
+    svgContainer.selectAll(".skill-dot.dot-decreasing-2021, .skill-dot.dot-decreasing-2025")
+        .on("mouseover", function(d) {
+            const tooltip = d3.select(".tooltip");
+            tooltip.transition().duration(200).style("opacity", 1);
+            tooltip.html(`
+                <strong>${d.skill}</strong><br/>
+                2021: ${(d.prop_2021 * 100).toFixed(1)}%<br/>
+                2025: ${(d.prop_2025 * 100).toFixed(1)}%<br/>
+                Change: ${(d.change * 100).toFixed(1)}%
+            `)
+                .style("left", (d3.event.pageX + 10) + "px")
+                .style("top", (d3.event.pageY - 28) + "px");
+            
+            // Highlight the related elements
+            const skillName = d.skill;
+            svgContainer.selectAll(".skill-line")
+                .transition().duration(200)
+                .attr("opacity", 0.2);
+            svgContainer.selectAll(".skill-dot")
+                .transition().duration(200)
+                .attr("opacity", 0.2);
+            svgContainer.selectAll(".skill-label")
+                .transition().duration(200)
+                .attr("opacity", 0.2);
+                
+            // Highlight just this skill's elements
+            svgContainer.selectAll(".skill-line").filter(function(d) { 
+                return d && d.skill === skillName; 
+            })
+                .transition().duration(200)
+                .attr("opacity", 1)
+                .attr("stroke-width", 3);
+                
+            svgContainer.selectAll(".skill-dot").filter(function(d) { 
+                return d && d.skill === skillName; 
+            })
+                .transition().duration(200)
+                .attr("opacity", 1)
+                .attr("r", 6);
+                
+            svgContainer.selectAll(".skill-label").filter(function(d) { 
+                return d && d.skill === skillName; 
+            })
+                .transition().duration(200)
+                .attr("opacity", 1)
+                .attr("font-weight", "bold");
+        })
+        .on("mouseout", function() {
+            const tooltip = d3.select(".tooltip");
+            tooltip.transition().duration(500).style("opacity", 0);
+            
+            // Restore all elements
+            svgContainer.selectAll(".skill-line")
+                .transition().duration(200)
+                .attr("opacity", 0.8)
+                .attr("stroke-width", 2);
+                
+            svgContainer.selectAll(".skill-dot")
+                .transition().duration(200)
+                .attr("opacity", 0.8)
+                .attr("r", 4);
+                
+            svgContainer.selectAll(".skill-label")
+                .transition().duration(200)
+                .attr("opacity", 0.9)
+                .attr("font-weight", "normal");
+        });
+}
+
+// --- Helper function to remove decreasing skills from slopegraph ---
+function removeSlopegraphDecreasing(svgContainer) {
+    // Update chart title
+    svgContainer.select(".chart-title")
+        .text("Skills with Increasing Demand (2021-2025)")
+        .transition()
+        .duration(500);
+    
+    // Remove decreasing skills elements with animation
+    svgContainer.selectAll(".decreasing-skills .skill-line")
+        .transition()
+        .duration(600)
+        .attr("opacity", 0)
+        .remove();
+        
+    svgContainer.selectAll(".decreasing-skills .skill-dot")
+        .transition()
+        .duration(600)
+        .attr("opacity", 0)
+        .remove();
+        
+    svgContainer.selectAll(".decreasing-skills .skill-label")
+        .transition()
+        .duration(600)
+        .attr("opacity", 0)
+        .remove();
+    
+    // Remove decreasing legend items
+    svgContainer.select(".legend rect:nth-child(3)")
+        .transition()
+        .duration(400)
+        .attr("width", 0)
+        .remove();
+        
+    svgContainer.select(".legend text:nth-child(4)")
+        .transition()
+        .duration(400)
+        .attr("opacity", 0)
+        .remove();
+    
+    // Remove the group after animations complete
+    setTimeout(function() {
+        svgContainer.selectAll(".decreasing-skills").remove();
+    }, 650);
+}
+
+
+
+
+
+// --- Initialize and Resize Handling ---
+initialize();
+d3.select(window).on('resize', initialize);
+
+// Update vertical centering on window resize
+function updateVerticalCenter() {
+    d3.select('#graph').style('top', 'calc(50vh - 250px)');
+}
+
+// Handle resize event for vertical centering
+window.addEventListener('resize', updateVerticalCenter);
+updateVerticalCenter(); // Initial call
+</script>
+
+
+<!-- Conclusion section -->
+<div class="report-header" style="margin-top: 100px; border-top: 1px solid #e2e2e2; padding-top: 30px;">
+    <h2 class="report-title" style="font-size: 32px;">Konklusion: Die Zukunft der Arbeit liegt zwischen Technologie und Soft Skills</h2>
+    <div style="max-width: 800px; margin: 0 auto; text-align: left;">
+        <p style="line-height: 1.6; margin-bottom: 20px;">
+            Unsere Analyse der Daten von Coursera, Kununu und Jobs.ch zeigt deutlich, wie sehr sich der Arbeitsmarkt in den letzten Jahren verändert hat und wie wichtig es ist, sowohl technologische als auch «menschliche» Fähigkeiten im Blick zu behalten.
+        </p>
+        
+        <h3 style="font-size: 22px; margin-top: 30px; color: #333;">Technologische und analytische Skills gewinnen an Bedeutung</h3>
+        <p style="line-height: 1.6; margin-bottom: 20px;">
+            Wir konnten feststellen, dass vor allem analytische und kognitive Fähigkeiten, wie Datenanalyse, kritisches Denken oder Business Analytics, stark im Kommen sind. Gleichzeitig sind neue Kompetenzen rund um Künstliche Intelligenz, zum Beispiel Prompt Engineering oder der Umgang mit generativen KI-Tools, wichtiger geworden. Diese Entwicklungen spiegeln wider, wie stark der technologische Wandel unser Lernen und Arbeiten beeinflusst.
+        </p>
+        
+        <h3 style="font-size: 22px; margin-top: 30px; color: #333;">Soft Skills bleiben unerlässlich</h3>
+        <p style="line-height: 1.6; margin-bottom: 20px;">
+            Spannend war für uns auch, dass in den Stellenanzeigen auf Jobs.ch vor allem Soft Skills wie Flexibilität, Teamfähigkeit und Kommunikation ganz oben stehen. Diese Fähigkeiten sind zwar weniger „neu" als KI-Skills, aber offensichtlich genauso zentral. Besonders in einer Arbeitswelt, die sich ständig verändert und von Zusammenarbeit geprägt ist.
+        </p>
+        
+        <h3 style="font-size: 22px; margin-top: 30px; color: #333;">Zukunftsbranchen kombinieren Technologie, Daten und Beratung</h3>
+        <p style="line-height: 1.6; margin-bottom: 20px;">
+            Unsere Auswertung der Kununu-Daten hat gezeigt, dass insbesondere Jobs in der IT, im Finanzsektor und in der Unternehmensberatung nicht nur gut bezahlt sind, sondern auch viel Zukunftspotenzial haben. Genau in diesen Branchen finden sich viele der Fähigkeiten wieder, die auch auf Lernplattformen stark nachgefragt werden. Das deutet für uns darauf hin, dass Weiterbildung in diesen Bereichen langfristig besonders lohnend ist.
+        </p>
+        
+        <h3 style="font-size: 22px; margin-top: 30px; color: #333;">Breite Kompetenzen als Erfolgsfaktor</h3>
+        <p style="line-height: 1.6; margin-bottom: 20px;">
+            Insgesamt wird klar: Wer heute beruflich vorankommen will, sollte nicht nur auf technische Skills setzen oder nur auf Soft Skills. Es ist gerade die Kombination aus beidem, die uns zukunftsfit macht. Analytisch denken können, neue Technologien verstehen, und gleichzeitig gut im Team arbeiten und kommunizieren.
+        </p>
+        
+        <h3 style="font-size: 22px; margin-top: 30px; color: #333;">Rückblick & Reflexion</h3>
+        <p style="line-height: 1.6; margin-bottom: 20px;">
+            Für uns war es besonders spannend, nicht nur über Trends am Arbeitsmarkt zu lesen, sondern selbst mit echten Daten zu arbeiten und eigene Zusammenhänge zu erkennen. Dabei haben wir viel gelernt im Umgang mit Datenvisualisierung oder Webscraping. Auch inhaltlich haben wir ein besseres Gefühl dafür bekommen, wie dynamisch und komplex der Wandel am Arbeitsmarkt wirklich ist.
+        </p>
+        <p style="line-height: 1.6; margin-bottom: 20px;">
+            Viele der Zukunftsjobs, über die heute gesprochen wird, existieren erst seit wenigen Jahren und viele Jobs, die heute noch selbstverständlich erscheinen, könnten in Zukunft stark verändert oder ganz verschwinden. Unsere Generation muss sich entsprechend darauf einstellen, dass der Jobmarkt in einem noch schnelleren Wechsel sein wird und wir uns in unserem Leben immer wieder weiterbilden müssen.
+        </p>
+        <p style="line-height: 1.6; margin-bottom: 20px;">
+            Gleichzeitig sehen wir aber auch Chancen: Wer bereit ist, sich weiterzubilden und offen bleibt für neue Technologien, kann den Wandel aktiv mitgestalten. Die Jobs der Zukunft werden nicht nur von Algorithmen geprägt, sondern auch von Menschen. Menschen wie wir, die bereit sind, sich weiterzuentwickeln.
+        </p>
+    </div>
+</div>
+
+<!-- Thank you section -->
+<div class="report-header" style="margin-top: 100px; border-top: 1px solid #e2e2e2; padding-top: 30px;">
+    <div class="report-subtitle">Vielen Dank für Ihre Aufmerksamkeit.</div>
+    <div class="report-byline" style="margin-top: 10px;">
+        Dieser Report wurde als Teil eines Kurses an der Universität St.Gallen erstellt.<br>
+        FS 2025
+    </div>
+    <div class="report-footer" style="margin-top: 20px; font-size: 12px; color: #888;">
+        © 2025 Universität St. Gallen. All rights reserved.
+    </div>
+</div>
+</body>
+</html>
